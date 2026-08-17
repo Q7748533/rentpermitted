@@ -1,5 +1,37 @@
 [
   {
+    "date": "Aug 17, 2026",
+    "label": "Charlotte, NC",
+    "text": "Regulation page updated — similarity 70.6% vs baseline. https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development",
+    "slug": "charlotte",
+    "url": "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development",
+    "similarity": 0.706
+  },
+  {
+    "date": "Aug 17, 2026",
+    "label": "Denver, CO",
+    "text": "Regulation page updated — similarity 87.0% vs baseline. https://www.denvergov.org/Government/Agencies-Departments-Offices/Excise-and-Licenses/Short-Term-Rentals",
+    "slug": "denver",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Excise-and-Licenses/Short-Term-Rentals",
+    "similarity": 0.87
+  },
+  {
+    "date": "Aug 17, 2026",
+    "label": "Honolulu, HI",
+    "text": "Regulation page updated — similarity 84.5% vs baseline. https://www.honolulu.gov/dpp/permitting/short-term-rentals.html",
+    "slug": "honolulu",
+    "url": "https://www.honolulu.gov/dpp/permitting/short-term-rentals.html",
+    "similarity": 0.845
+  },
+  {
+    "date": "Aug 17, 2026",
+    "label": "Seattle, WA",
+    "text": "Regulation page updated — similarity 89.8% vs baseline. https://www.seattle.gov/business-regulations/short-term-rentals",
+    "slug": "seattle",
+    "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
+    "similarity": 0.898
+  },
+  {
     "date": "Aug 03, 2026",
     "label": "Charlotte, NC",
     "text": "Regulation page updated — similarity 68.1% vs baseline. https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development",
@@ -70,37 +102,5 @@
     "slug": "orlando",
     "url": "https://www.orlando.gov/Building-Development/Permits/Short-Term-Rental",
     "similarity": 0.89
-  },
-  {
-    "date": "Jun 29, 2026",
-    "label": "Seattle, WA",
-    "text": "Regulation page updated — similarity 89.8% vs baseline. https://www.seattle.gov/business-regulations/short-term-rentals",
-    "slug": "seattle",
-    "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
-    "similarity": 0.898
-  },
-  {
-    "date": "Jun 22, 2026",
-    "label": "Seattle, WA",
-    "text": "Regulation page updated — similarity 89.6% vs baseline. https://www.seattle.gov/business-regulations/short-term-rentals",
-    "slug": "seattle",
-    "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
-    "similarity": 0.896
-  },
-  {
-    "date": "Jun 15, 2026",
-    "label": "Atlanta, GA",
-    "text": "Regulation page updated — similarity 81.0% vs baseline. https://www.atlantaga.gov/government/departments/city-planning/office-of-buildings/short-term-rentals",
-    "slug": "atlanta",
-    "url": "https://www.atlantaga.gov/government/departments/city-planning/office-of-buildings/short-term-rentals",
-    "similarity": 0.81
-  },
-  {
-    "date": "Jun 15, 2026",
-    "label": "New York City, NY",
-    "text": "Regulation page updated — similarity 77.8% vs baseline. https://www.nyc.gov/site/specialenforcement/business/short-term-rentals.page",
-    "slug": "new-york-city",
-    "url": "https://www.nyc.gov/site/specialenforcement/business/short-term-rentals.page",
-    "similarity": 0.778
   }
 ]
