@@ -1,0 +1,122 @@
+{
+  "_purpose": "RentPermitted 数字台账：页面上每个数字都必须在这里有一条出处链（值 + 官方原句 + 来源 URL + 阅读日期）。没有条目 = 未核验。",
+  "_rules": [
+    "excerpt 必须能在 source_url 的页面正文里逐字找到（归一化：NFKC、弯引号/破折号统一、去掉所有空白、小写）",
+    "value 必须出现在对应城市页的正文里；页面有、台账没有的数字会在报告里列为「未核验数字」",
+    "每读一次官方页就更新 read_on；官方页变了由 tools/watch_sources.py 每天 diff"
+  ],
+  "entries": [
+    {
+      "city": "austin",
+      "field": "license_fee_new",
+      "value": "$736.60",
+      "excerpt": "An operating license for a new STR is $736.60.",
+      "source_url": "https://www.austintexas.gov/department/short-term-rentals",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "austin",
+      "field": "license_fee_renewal",
+      "value": "$369.60",
+      "excerpt": "STR operating license renewals are $369.60.",
+      "source_url": "https://www.austintexas.gov/department/short-term-rentals",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "austin",
+      "field": "venue_project_tax",
+      "value": "2%",
+      "excerpt": "The City of Austin requires that an additional tax of two percent (2%) be imposed on each hotel charge for the purpose of financing a venue project.",
+      "source_url": "https://www.austintexas.gov/financial-services/hotel-and-rental-tax",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "san-francisco",
+      "field": "str_application_fee",
+      "value": "$925",
+      "excerpt": "The application fee is $925.",
+      "source_url": "https://sfplanning.org/str/faqs-short-term-rentals",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "san-francisco",
+      "field": "tot_rate",
+      "value": "14%",
+      "excerpt": "14% transient occupancy tax",
+      "source_url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "denver",
+      "field": "application_fee",
+      "value": "$50",
+      "excerpt": "An application fee of $50 and an annual license fee of $100 will be assessed for individual short-term rental license applications.",
+      "source_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals/Short-term-rental-FAQ",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "denver",
+      "field": "annual_license_fee",
+      "value": "$100",
+      "excerpt": "An application fee of $50 and an annual license fee of $100 will be assessed for individual short-term rental license applications.",
+      "source_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals/Short-term-rental-FAQ",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "boston",
+      "field": "state_excise",
+      "value": "5.7%",
+      "excerpt": "Massachusetts has a state room occupancy excise tax rate of 5.7%.",
+      "source_url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "boston",
+      "field": "boston_local_option",
+      "value": "6.5%",
+      "excerpt": "cities and towns are permitted to charge a local room occupancy excise tax up to 6% (6.5% for Boston)",
+      "source_url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "boston",
+      "field": "convention_center",
+      "value": "2.75%",
+      "excerpt": "an additional 2.75% tax is charged for convention center funding",
+      "source_url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "seattle",
+      "field": "license_fee",
+      "value": "$75",
+      "excerpt": "The fee for an STR operator regulatory license is $75 per unit and it must be renewed annually.",
+      "source_url": "https://www.seattle.gov/business-regulations/short-term-rentals",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "chicago",
+      "field": "city_tax_total",
+      "value": "10.5%",
+      "excerpt": "For vacation rentals and shared housing units, a 6% surcharge in addition to the 4.5% base rate for a total City tax rate of 10.5%",
+      "source_url": "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.html",
+      "read_on": "2026-11-27"
+    },
+    {
+      "city": "houston",
+      "field": "license_fee",
+      "value": "$275",
+      "excerpt": "The annual registration fee is $275 per rental property.",
+      "source_url": "https://www.houstontx.gov/ara/20250417.html",
+      "read_on": "2026-11-28"
+    },
+    {
+      "city": "washington-dc",
+      "field": "license_fee",
+      "value": "$99",
+      "excerpt": "Short-Term Rental STR License: $99 Vacation Rental License: $99 Both licenses run for a two-year term.",
+      "source_url": "https://dlcp.dc.gov/es/node/1840816",
+      "read_on": "2026-11-28"
+    }
+  ]
+}

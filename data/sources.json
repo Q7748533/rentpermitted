@@ -1,0 +1,360 @@
+{
+ "_purpose": "每个城市页声明的官方来源，供引文核验",
+ "generated_from": "各页 Official Resources 区块",
+ "cities": [
+  {
+   "state": "arizona",
+   "city": "phoenix",
+   "page": "/arizona/phoenix",
+   "sources": [
+    {
+     "url": "https://www.phoenix.gov/administration/departments/pdd/registration-licensing/short-term-rental-registry.html",
+     "title": "Phoenix STR Licensing"
+    }
+   ]
+  },
+  {
+   "state": "arizona",
+   "city": "scottsdale",
+   "page": "/arizona/scottsdale",
+   "sources": [
+    {
+     "url": "https://www.scottsdaleaz.gov/codes-and-ordinances/vacation-and-short-term-rentals",
+     "title": "City of Scottsdale : STR Licensing"
+    },
+    {
+     "url": "https://aztaxes.gov/",
+     "title": "Arizona Department of Revenue : TPT"
+    },
+    {
+     "url": "https://www.scottsdaleaz.gov/codes/short-term-rentals",
+     "title": "Scottsdale STR Ordinance"
+    }
+   ]
+  },
+  {
+   "state": "california",
+   "city": "los-angeles",
+   "page": "/california/los-angeles",
+   "sources": [
+    {
+     "url": "https://planning.lacity.gov/node/133665",
+     "title": "LA Home-Sharing"
+    }
+   ]
+  },
+  {
+   "state": "california",
+   "city": "san-diego",
+   "page": "/california/san-diego",
+   "sources": [
+    {
+     "url": "https://www.sandiego.gov/treasurer/short-term-residential-occupancy",
+     "title": "San Diego STR Ordinance"
+    }
+   ]
+  },
+  {
+   "state": "california",
+   "city": "san-francisco",
+   "page": "/california/san-francisco",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments/office-short-term-rentals",
+     "title": "SF STR Office"
+    }
+   ]
+  },
+  {
+   "state": "colorado",
+   "city": "denver",
+   "page": "/colorado/denver",
+   "sources": [
+    {
+     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals",
+     "title": "Denver Excise &amp; Licenses : STR"
+    },
+    {
+     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals",
+     "title": "Denver STR License Application"
+    },
+    {
+     "url": "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic97_ShortTermRentals.pdf",
+     "title": "Denver Lodger&#x27;s Tax Information"
+    }
+   ]
+  },
+  {
+   "state": "district-of-columbia",
+   "city": "washington-dc",
+   "page": "/district-of-columbia/washington-dc",
+   "sources": [
+    {
+     "url": "https://dcra.dc.gov/short-term-rentals",
+     "title": "DC STR Licensing"
+    }
+   ]
+  },
+  {
+   "state": "florida",
+   "city": "miami-beach",
+   "page": "/florida/miami-beach",
+   "sources": [
+    {
+     "url": "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/",
+     "title": "Miami Beach : STR Information"
+    },
+    {
+     "url": "https://www.miamidade.gov/",
+     "title": "Miami-Dade County : Certificate of Use"
+    }
+   ]
+  },
+  {
+   "state": "florida",
+   "city": "orlando",
+   "page": "/florida/orlando",
+   "sources": [
+    {
+     "url": "https://www.orlando.gov/Initiatives/Home-Sharing-Registration",
+     "title": "City of Orlando : Short-Term Rentals"
+    },
+    {
+     "url": "https://www.orangecountyfl.net/",
+     "title": "Orange County STR Information"
+    },
+    {
+     "url": "https://www.myfloridalicense.com/",
+     "title": "Florida DBPR : Vacation Rentals"
+    }
+   ]
+  },
+  {
+   "state": "georgia",
+   "city": "atlanta",
+   "page": "/georgia/atlanta",
+   "sources": [
+    {
+     "url": "https://www.atlantaga.gov/government/departments/city-planning/office-of-buildings/short-term-rentals",
+     "title": "Atlanta STR Permit"
+    }
+   ]
+  },
+  {
+   "state": "georgia",
+   "city": "savannah",
+   "page": "/georgia/savannah",
+   "sources": [
+    {
+     "url": "https://www.savannahga.gov/1637/Short-Term-Vacation-Rentals",
+     "title": "Savannah STR Program"
+    }
+   ]
+  },
+  {
+   "state": "hawaii",
+   "city": "honolulu",
+   "page": "/hawaii/honolulu",
+   "sources": [
+    {
+     "url": "https://www.honolulu.gov/dpp/permitting/short-term-rentals.html",
+     "title": "Honolulu DPP : STR"
+    }
+   ]
+  },
+  {
+   "state": "illinois",
+   "city": "chicago",
+   "page": "/illinois/chicago",
+   "sources": [
+    {
+     "url": "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html",
+     "title": "Chicago BACP : Shared Housing"
+    }
+   ]
+  },
+  {
+   "state": "louisiana",
+   "city": "new-orleans",
+   "page": "/louisiana/new-orleans",
+   "sources": [
+    {
+     "url": "https://nola.gov/short-term-rentals/",
+     "title": "New Orleans STR Administration"
+    }
+   ]
+  },
+  {
+   "state": "massachusetts",
+   "city": "boston",
+   "page": "/massachusetts/boston",
+   "sources": [
+    {
+     "url": "https://www.boston.gov/departments/inspectional-services/short-term-rentals",
+     "title": "Boston STR Registration"
+    }
+   ]
+  },
+  {
+   "state": "nevada",
+   "city": "las-vegas",
+   "page": "/nevada/las-vegas",
+   "sources": [
+    {
+     "url": "https://www.clarkcountynv.gov/business/doing_business_with_clark_county/divisions/regulated_business/short_term_rentals/",
+     "title": "Clark County STR"
+    }
+   ]
+  },
+  {
+   "state": "new-york",
+   "city": "new-york-city",
+   "page": "/new-york/new-york-city",
+   "sources": [
+    {
+     "url": "https://www.nyc.gov/site/specialenforcement/registration-law/registration.page",
+     "title": "NYC OSE"
+    }
+   ]
+  },
+  {
+   "state": "north-carolina",
+   "city": "asheville",
+   "page": "/north-carolina/asheville",
+   "sources": [
+    {
+     "url": "https://www.ashevillenc.gov/department/development-services/homestays/",
+     "title": "Asheville Homestay Program"
+    }
+   ]
+  },
+  {
+   "state": "north-carolina",
+   "city": "charlotte",
+   "page": "/north-carolina/charlotte",
+   "sources": [
+    {
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development",
+     "title": "City of Charlotte : Planning, Design &amp; Development"
+    },
+    {
+     "url": "https://library.municode.com/nc/charlotte/codes/code_of_ordinances",
+     "title": "Municode : Charlotte Code of Ordinances (UDO)"
+    },
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/rentals-accommodations",
+     "title": "NC Department of Revenue : Rentals &amp; Accommodations"
+    },
+    {
+     "url": "https://tax.mecknc.gov/",
+     "title": "Mecklenburg County Tax Office"
+    }
+   ]
+  },
+  {
+   "state": "oregon",
+   "city": "portland",
+   "page": "/oregon/portland",
+   "sources": [
+    {
+     "url": "https://www.portland.gov/bds/astr-permits/before-you-apply",
+     "title": "Portland STR Program"
+    }
+   ]
+  },
+  {
+   "state": "pennsylvania",
+   "city": "philadelphia",
+   "page": "/pennsylvania/philadelphia",
+   "sources": []
+  },
+  {
+   "state": "south-carolina",
+   "city": "charleston",
+   "page": "/south-carolina/charleston",
+   "sources": [
+    {
+     "url": "https://www.charleston-sc.gov/144/Short-Term-Rentals",
+     "title": "Charleston STR Program"
+    }
+   ]
+  },
+  {
+   "state": "tennessee",
+   "city": "nashville",
+   "page": "/tennessee/nashville",
+   "sources": [
+    {
+     "url": "https://www.nashville.gov/departments/codes/short-term-rentals",
+     "title": "Metro Nashville Codes : STR Permits"
+    },
+    {
+     "url": "https://www.nashville.gov/departments/codes/short-term-rentals/frequently-asked-questions",
+     "title": "Nashville STR FAQ"
+    },
+    {
+     "url": "https://www.nashville.gov/departments/finance/division-accounts/collections/pay-hotel-occupancy-privilege-tax",
+     "title": "Hotel Occupancy Tax Payment"
+    }
+   ]
+  },
+  {
+   "state": "texas",
+   "city": "austin",
+   "page": "/texas/austin",
+   "sources": [
+    {
+     "url": "https://www.austintexas.gov/department/short-term-rentals",
+     "title": "Austin Development Services : STR Licensing"
+    },
+    {
+     "url": "https://abc.austintexas.gov/",
+     "title": "Austin Build + Connect Portal"
+    },
+    {
+     "url": "https://library.municode.com/tx/austin/codes/code_of_ordinances",
+     "title": "City of Austin Code : STR Ordinance"
+    }
+   ]
+  },
+  {
+   "state": "texas",
+   "city": "dallas",
+   "page": "/texas/dallas",
+   "sources": [
+    {
+     "url": "https://dallascityhall.com/departments/budget/financialtransparency/Pages/Short-Term-Rentals.aspx",
+     "title": "Dallas STR Registration"
+    }
+   ]
+  },
+  {
+   "state": "texas",
+   "city": "houston",
+   "page": "/texas/houston",
+   "sources": [
+    {
+     "url": "https://www.houstontx.gov/ara/",
+     "title": "Houston STR Registration"
+    }
+   ]
+  },
+  {
+   "state": "texas",
+   "city": "san-antonio",
+   "page": "/texas/san-antonio",
+   "sources": []
+  },
+  {
+   "state": "washington",
+   "city": "seattle",
+   "page": "/washington/seattle",
+   "sources": [
+    {
+     "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
+     "title": "Seattle STR Operator License"
+    }
+   ]
+  }
+ ]
+}

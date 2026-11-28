@@ -1,0 +1,232 @@
+{
+ "sources": {
+  "https://www.phoenix.gov/administration/departments/pdd/registration-licensing/short-term-rental-registry.html": {
+   "hash": "636a0c6ba2fd1ab5",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "phoenix",
+   "title": "Phoenix STR Licensing"
+  },
+  "https://aztaxes.gov/": {
+   "hash": "b77443de648e0e47",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "scottsdale",
+   "title": "Arizona Department of Revenue : TPT"
+  },
+  "https://www.scottsdaleaz.gov/codes/short-term-rentals": {
+   "hash": "ddfa4b251ea83a46",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "scottsdale",
+   "title": "Scottsdale STR Ordinance"
+  },
+  "https://www.sandiego.gov/treasurer/short-term-residential-occupancy": {
+   "hash": "e0b6b77eaaeaff37",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "san-diego",
+   "title": "San Diego STR Ordinance"
+  },
+  "https://dcra.dc.gov/short-term-rentals": {
+   "hash": "83f1a2535c190524",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "washington-dc",
+   "title": "DC STR Licensing"
+  },
+  "https://www.miamidade.gov/": {
+   "hash": "33cd993599798031",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "miami-beach",
+   "title": "Miami-Dade County : Certificate of Use"
+  },
+  "https://www.orangecountyfl.net/": {
+   "hash": "a084c5bc9040b054",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "orlando",
+   "title": "Orange County STR Information"
+  },
+  "https://www.myfloridalicense.com/": {
+   "hash": "27a1137e933e9ef5",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "orlando",
+   "title": "Florida DBPR : Vacation Rentals"
+  },
+  "https://www.savannahga.gov/1637/Short-Term-Vacation-Rentals": {
+   "hash": "f3e2295c4bb2adf6",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "savannah",
+   "title": "Savannah STR Program"
+  },
+  "https://www.honolulu.gov/dpp/permitting/short-term-rentals.html": {
+   "hash": "f57e3db951ebd276",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "honolulu",
+   "title": "Honolulu DPP : STR"
+  },
+  "https://nola.gov/short-term-rentals/": {
+   "hash": "4e2b0f2bdd7699ef",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "new-orleans",
+   "title": "New Orleans STR Administration"
+  },
+  "https://www.boston.gov/departments/inspectional-services/short-term-rentals": {
+   "hash": "e722f5b78169f096",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "boston",
+   "title": "Boston STR Registration"
+  },
+  "https://www.nyc.gov/site/specialenforcement/registration-law/registration.page": {
+   "hash": "0a920aca939e7f74",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "new-york-city",
+   "title": "NYC OSE"
+  },
+  "https://www.ashevillenc.gov/department/development-services/homestays/": {
+   "hash": "2c13c9ecde8a1c92",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "asheville",
+   "title": "Asheville Homestay Program"
+  },
+  "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development": {
+   "hash": "963c333bea60b1f0",
+   "last_seen": "2026-11-27T21:42:57+08:00",
+   "city": "charlotte",
+   "title": "City of Charlotte : Planning, Design &amp; Development"
+  },
+  "https://library.municode.com/nc/charlotte/codes/code_of_ordinances": {
+   "hash": "f6a7c2a13738d442",
+   "last_seen": "2026-11-27T21:42:57+08:00",
+   "city": "charlotte",
+   "title": "Municode : Charlotte Code of Ordinances (UDO)"
+  },
+  "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/rentals-accommodations": {
+   "hash": "48333c652311e44b",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "charlotte",
+   "title": "NC Department of Revenue : Rentals &amp; Accommodations"
+  },
+  "https://tax.mecknc.gov/": {
+   "hash": "4bf2fbd42fd1aa2b",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "charlotte",
+   "title": "Mecklenburg County Tax Office"
+  },
+  "https://www.charleston-sc.gov/144/Short-Term-Rentals": {
+   "hash": "997820fbf89df29d",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "charleston",
+   "title": "Charleston STR Program"
+  },
+  "https://www.nashville.gov/departments/codes/short-term-rentals/frequently-asked-questions": {
+   "hash": "b9dcf73da35baaf9",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "nashville",
+   "title": "Nashville STR FAQ"
+  },
+  "https://www.nashville.gov/departments/finance/division-accounts/collections/pay-hotel-occupancy-privilege-tax": {
+   "hash": "d0ff7296e3b4f5f5",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "nashville",
+   "title": "Hotel Occupancy Tax Payment"
+  },
+  "https://www.austintexas.gov/department/short-term-rentals": {
+   "hash": "ea01917e803d5f21",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "austin",
+   "title": "Austin Development Services : STR Licensing"
+  },
+  "https://abc.austintexas.gov/": {
+   "hash": "edf07bb9746d7784",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "austin",
+   "title": "Austin Build + Connect Portal"
+  },
+  "https://library.municode.com/tx/austin/codes/code_of_ordinances": {
+   "hash": "736dc8168422e024",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "austin",
+   "title": "City of Austin Code : STR Ordinance"
+  },
+  "https://www.houstontx.gov/ara/": {
+   "hash": "c52c91522c0e7308",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "houston",
+   "title": "Houston STR Registration"
+  },
+  "https://www.scottsdaleaz.gov/codes-and-ordinances/vacation-and-short-term-rentals": {
+   "hash": "caec51ce5490e4bb",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "scottsdale",
+   "title": "City of Scottsdale : STR Licensing"
+  },
+  "https://planning.lacity.gov/node/133665": {
+   "hash": "3f590c71317632f4",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "los-angeles",
+   "title": "LA Home-Sharing"
+  },
+  "https://www.sf.gov/departments/office-short-term-rentals": {
+   "hash": "6d9e2cbf7bcdad3d",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "san-francisco",
+   "title": "SF STR Office"
+  },
+  "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals": {
+   "hash": "f7b71ad4786a45e2",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "denver",
+   "title": "Denver STR License Application"
+  },
+  "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic97_ShortTermRentals.pdf": {
+   "hash": "fe0168e07846b3b6",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "denver",
+   "title": "Denver Lodger&#x27;s Tax Information"
+  },
+  "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/": {
+   "hash": "8543c9657e5a3c7f",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "miami-beach",
+   "title": "Miami Beach : STR Information"
+  },
+  "https://www.orlando.gov/Initiatives/Home-Sharing-Registration": {
+   "hash": "761ac1b66cc5bd70",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "orlando",
+   "title": "City of Orlando : Short-Term Rentals"
+  },
+  "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html": {
+   "hash": "e37b2d97be70a399",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "chicago",
+   "title": "Chicago BACP : Shared Housing"
+  },
+  "https://www.clarkcountynv.gov/business/doing_business_with_clark_county/divisions/regulated_business/short_term_rentals/": {
+   "hash": "a7871e1ac84c2524",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "las-vegas",
+   "title": "Clark County STR"
+  },
+  "https://www.portland.gov/bds/astr-permits/before-you-apply": {
+   "hash": "81970feedeb6d93d",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "portland",
+   "title": "Portland STR Program"
+  },
+  "https://www.nashville.gov/departments/codes/short-term-rentals": {
+   "hash": "89381e3d411cd382",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "nashville",
+   "title": "Metro Nashville Codes : STR Permits"
+  },
+  "https://dallascityhall.com/departments/budget/financialtransparency/Pages/Short-Term-Rentals.aspx": {
+   "hash": "4253a19a0f87c3da",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "dallas",
+   "title": "Dallas STR Registration"
+  },
+  "https://www.seattle.gov/business-regulations/short-term-rentals": {
+   "hash": "88044b98a25e4ff1",
+   "last_seen": "2026-11-27T22:00:15+08:00",
+   "city": "seattle",
+   "title": "Seattle STR Operator License"
+  }
+ }
+}
