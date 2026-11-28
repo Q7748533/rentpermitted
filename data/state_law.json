@@ -401,13 +401,13 @@
     {
       "state": "georgia",
       "topic": "lodging_tax",
-      "status": "unknown",
-      "statute": "O.C.G.A. § 48-13-51（地方住宿消费税）",
-      "value": "Local hotel/motel excise tax of up to 8% is authorized under O.C.G.A. § 48-13-51; the state-level rate could not be confirmed on an official page on 2026-11-28.",
-      "excerpt": null,
-      "source_url": null,
+      "status": "verified",
+      "statute": "Ga. Comp. R. & Regs. 560-13-2-.01（State Hotel-Motel Fee）",
+      "value": "Georgia levies a $5.00 per night State Hotel-Motel Fee on each rented night, collected by the innkeeper or marketplace innkeeper; extended-stay rentals are exempt. The percentage state sales-tax rate on accommodations could not be confirmed on an official page on 2026-11-28.",
+      "excerpt": "The state hotel motel fee is a $5.00 per night fee on each calendar night an accommodation is rented or leased by an innkeeper or marketplace innkeeper",
+      "source_url": "https://dor.georgia.gov/state-hotel-motel-faq",
       "read_on": "2026-11-28",
-      "note": "dor.georgia.gov 的 sales-use-tax 与 hotel-motel-excise-tax 两个地址分别返回 404 与空壳页（JS 渲染），DCA 的《Hotel/Motel Excise Tax Rates and Revenue Report》是 PDF 抽不出文字。所以州级税率标 unknown，不猜 4%。"
+      "note": "DOR 的 State Hotel-Motel FAQ。站上原来只有「地方 hotel/motel excise 最高 8%」（O.C.G.A. § 48-13-51），漏了这个州级固定费。州销售税百分比仍未核到：dor.georgia.gov 的 sales-use-tax 两个地址一个 404 一个空壳页。"
     },
     {
       "state": "hawaii",
