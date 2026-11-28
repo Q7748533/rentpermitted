@@ -1,0 +1,111 @@
+{
+ "_purpose": "给单源城市补的第二个官方源；build_sources.py 合并进 sources.json",
+ "_candidate_unverified": true,
+ "cities": {
+  "arizona/phoenix": {
+   "url": "https://www.azleg.gov/ars/9/00500-39.htm",
+   "title": "Arizona Revised Statutes 9-500.39 (state preemption)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "california/los-angeles": {
+   "url": "https://finance.lacity.gov/transient-occupancy-tax-requirements",
+   "title": "LA Transient Occupancy Tax requirements (Office of Finance)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "california/san-diego": {
+   "url": "https://www.sandiego.gov/treasurer/taxesfees/tot",
+   "title": "San Diego Transient Occupancy Tax (Treasurer)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "california/san-francisco": {
+   "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+   "title": "SF Transient Occupancy Tax (Treasurer)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "district-of-columbia/washington-dc": {
+   "url": "https://dlcp.dc.gov/es/node/1840816",
+   "title": "DC DLCP fee schedule (STR license)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "georgia/atlanta": {
+   "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+   "title": "Georgia State Hotel-Motel Fee FAQ",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "georgia/savannah": {
+   "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+   "title": "Georgia State Hotel-Motel Fee FAQ",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "hawaii/honolulu": {
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237D/HRS_0237D-0002.htm",
+   "title": "HRS 237D-2 (TAT rate)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "illinois/chicago": {
+   "url": "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.html",
+   "title": "Chicago Hotel Accommodations Tax (Finance)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "louisiana/new-orleans": {
+   "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax-reform/what-is-the-state-sales-tax-rate-for-sleeping-rooms-hotel-rooms-motel-rooms-and-similar-accommodations/",
+   "title": "LA La. R.S. 47:302（州销售税，含住宿）",
+   "why": "州级官方源（取自 state_law.json 已核验条目）"
+  },
+  "massachusetts/boston": {
+   "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+   "title": "Massachusetts Room Occupancy Excise Tax",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "nevada/las-vegas": {
+   "url": "https://www.leg.state.nv.us/NRS/NRS-244.html",
+   "title": "NRS 244 (county STR licensing)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "new-york/new-york-city": {
+   "url": "https://www.nyc.gov/site/finance/business/business-hotel-room-occupancy-tax.page",
+   "title": "NYC Hotel Room Occupancy Tax (Finance)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "north-carolina/asheville": {
+   "url": "https://www.ashevillenc.gov/service/apply-for-a-homestay-permit/",
+   "title": "Asheville homestay permit application",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "oregon/portland": {
+   "url": "https://www.portland.gov/revenue/transient-lodgings-tax",
+   "title": "Portland Transient Lodgings Tax (Revenue)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "pennsylvania/philadelphia": {
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/home-sharing",
+   "title": "PA 72 P.S. § 7201（酒店占用税）",
+   "why": "州级官方源（取自 state_law.json 已核验条目）"
+  },
+  "south-carolina/charleston": {
+   "url": "https://www.charleston-sc.gov/2317/FAQs",
+   "title": "Charleston STR FAQs (business license)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "texas/dallas": {
+   "url": "https://comptroller.texas.gov/taxes/hotel/",
+   "title": "Texas Hotel Occupancy Tax (Comptroller)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "texas/houston": {
+   "url": "https://www.houstontx.gov/ara/20250417.html",
+   "title": "Houston City Council STR regulations (2025-04-17)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "texas/san-antonio": {
+   "url": "https://comptroller.texas.gov/taxes/hotel/",
+   "title": "Texas Hotel Occupancy Tax (Comptroller)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  },
+  "washington/seattle": {
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.020",
+   "title": "RCW 64.37.020 (STR definitions)",
+   "why": "城市专属第二源（本轮检索，待 verify_extra 抓取确认）"
+  }
+ }
+}

@@ -2,177 +2,236 @@
  "sources": {
   "https://www.phoenix.gov/administration/departments/pdd/registration-licensing/short-term-rental-registry.html": {
    "hash": "636a0c6ba2fd1ab5",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "phoenix",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "phoenix"
+   ],
    "title": "Phoenix STR Licensing"
   },
   "https://aztaxes.gov/": {
    "hash": "b77443de648e0e47",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "scottsdale",
-   "title": "Arizona Department of Revenue : TPT"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "scottsdale"
+   ],
+   "title": "Arizona Department of Revenue — TPT"
   },
   "https://www.scottsdaleaz.gov/codes/short-term-rentals": {
    "hash": "ddfa4b251ea83a46",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "scottsdale",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "scottsdale"
+   ],
    "title": "Scottsdale STR Ordinance"
   },
   "https://www.sandiego.gov/treasurer/short-term-residential-occupancy": {
    "hash": "e0b6b77eaaeaff37",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "san-diego",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-diego"
+   ],
    "title": "San Diego STR Ordinance"
   },
   "https://dcra.dc.gov/short-term-rentals": {
    "hash": "83f1a2535c190524",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "washington-dc",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "washington-dc"
+   ],
    "title": "DC STR Licensing"
   },
   "https://www.miamidade.gov/": {
    "hash": "33cd993599798031",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "miami-beach",
-   "title": "Miami-Dade County : Certificate of Use"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "miami-beach"
+   ],
+   "title": "Miami-Dade County — Certificate of Use"
   },
   "https://www.orangecountyfl.net/": {
-   "hash": "a084c5bc9040b054",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "orlando",
+   "hash": "049bbb3d8698a46d",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "orlando"
+   ],
    "title": "Orange County STR Information"
   },
   "https://www.myfloridalicense.com/": {
    "hash": "27a1137e933e9ef5",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "orlando",
-   "title": "Florida DBPR : Vacation Rentals"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "orlando"
+   ],
+   "title": "Florida DBPR — Vacation Rentals"
   },
   "https://www.savannahga.gov/1637/Short-Term-Vacation-Rentals": {
    "hash": "f3e2295c4bb2adf6",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "savannah",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "savannah"
+   ],
    "title": "Savannah STR Program"
   },
   "https://www.honolulu.gov/dpp/permitting/short-term-rentals.html": {
    "hash": "f57e3db951ebd276",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "honolulu",
-   "title": "Honolulu DPP : STR"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "honolulu"
+   ],
+   "title": "Honolulu DPP — STR"
   },
   "https://nola.gov/short-term-rentals/": {
    "hash": "4e2b0f2bdd7699ef",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "new-orleans",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-orleans"
+   ],
    "title": "New Orleans STR Administration"
   },
   "https://www.boston.gov/departments/inspectional-services/short-term-rentals": {
    "hash": "e722f5b78169f096",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "boston",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "boston"
+   ],
    "title": "Boston STR Registration"
   },
   "https://www.nyc.gov/site/specialenforcement/registration-law/registration.page": {
    "hash": "0a920aca939e7f74",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "new-york-city",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-york-city"
+   ],
    "title": "NYC OSE"
   },
   "https://www.ashevillenc.gov/department/development-services/homestays/": {
    "hash": "2c13c9ecde8a1c92",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "asheville",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "asheville"
+   ],
    "title": "Asheville Homestay Program"
   },
   "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development": {
    "hash": "963c333bea60b1f0",
-   "last_seen": "2026-11-27T21:42:57+08:00",
-   "city": "charlotte",
-   "title": "City of Charlotte : Planning, Design &amp; Development"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charlotte"
+   ],
+   "title": "City of Charlotte — Planning, Design &amp; Development"
   },
   "https://library.municode.com/nc/charlotte/codes/code_of_ordinances": {
    "hash": "f6a7c2a13738d442",
-   "last_seen": "2026-11-27T21:42:57+08:00",
-   "city": "charlotte",
-   "title": "Municode : Charlotte Code of Ordinances (UDO)"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charlotte"
+   ],
+   "title": "Municode — Charlotte Code of Ordinances (UDO)"
   },
   "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/rentals-accommodations": {
    "hash": "48333c652311e44b",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "charlotte",
-   "title": "NC Department of Revenue : Rentals &amp; Accommodations"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charlotte"
+   ],
+   "title": "NC Department of Revenue — Rentals &amp; Accommodations"
   },
   "https://tax.mecknc.gov/": {
    "hash": "4bf2fbd42fd1aa2b",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "charlotte",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charlotte"
+   ],
    "title": "Mecklenburg County Tax Office"
   },
   "https://www.charleston-sc.gov/144/Short-Term-Rentals": {
    "hash": "997820fbf89df29d",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "charleston",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charleston"
+   ],
    "title": "Charleston STR Program"
   },
   "https://www.nashville.gov/departments/codes/short-term-rentals/frequently-asked-questions": {
    "hash": "b9dcf73da35baaf9",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "nashville",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "nashville"
+   ],
    "title": "Nashville STR FAQ"
   },
   "https://www.nashville.gov/departments/finance/division-accounts/collections/pay-hotel-occupancy-privilege-tax": {
    "hash": "d0ff7296e3b4f5f5",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "nashville",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "nashville"
+   ],
    "title": "Hotel Occupancy Tax Payment"
   },
   "https://www.austintexas.gov/department/short-term-rentals": {
    "hash": "ea01917e803d5f21",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "austin",
-   "title": "Austin Development Services : STR Licensing"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "austin"
+   ],
+   "title": "Austin Development Services — STR Licensing"
   },
   "https://abc.austintexas.gov/": {
    "hash": "edf07bb9746d7784",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "austin",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "austin"
+   ],
    "title": "Austin Build + Connect Portal"
   },
   "https://library.municode.com/tx/austin/codes/code_of_ordinances": {
    "hash": "736dc8168422e024",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "austin",
-   "title": "City of Austin Code : STR Ordinance"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "austin"
+   ],
+   "title": "City of Austin Code — STR Ordinance"
   },
   "https://www.houstontx.gov/ara/": {
    "hash": "c52c91522c0e7308",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "houston",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "houston"
+   ],
    "title": "Houston STR Registration"
   },
   "https://www.scottsdaleaz.gov/codes-and-ordinances/vacation-and-short-term-rentals": {
    "hash": "caec51ce5490e4bb",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "scottsdale",
-   "title": "City of Scottsdale : STR Licensing"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "scottsdale"
+   ],
+   "title": "City of Scottsdale — STR Licensing"
   },
   "https://planning.lacity.gov/node/133665": {
    "hash": "3f590c71317632f4",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "los-angeles",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "los-angeles"
+   ],
    "title": "LA Home-Sharing"
   },
   "https://www.sf.gov/departments/office-short-term-rentals": {
    "hash": "6d9e2cbf7bcdad3d",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "san-francisco",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-francisco"
+   ],
    "title": "SF STR Office"
   },
   "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals": {
-   "hash": "f7b71ad4786a45e2",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "denver",
-   "title": "Denver STR License Application"
+   "hash": "8c5f85d40bf4faca",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "denver",
+    "denver"
+   ],
+   "title": "Denver Excise &amp; Licenses — STR"
   },
   "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic97_ShortTermRentals.pdf": {
    "hash": "fe0168e07846b3b6",
@@ -182,51 +241,454 @@
   },
   "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/": {
    "hash": "8543c9657e5a3c7f",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "miami-beach",
-   "title": "Miami Beach : STR Information"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "miami-beach"
+   ],
+   "title": "Miami Beach — STR Information"
   },
   "https://www.orlando.gov/Initiatives/Home-Sharing-Registration": {
    "hash": "761ac1b66cc5bd70",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "orlando",
-   "title": "City of Orlando : Short-Term Rentals"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "orlando"
+   ],
+   "title": "City of Orlando — Short-Term Rentals"
   },
   "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html": {
    "hash": "e37b2d97be70a399",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "chicago",
-   "title": "Chicago BACP : Shared Housing"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "chicago"
+   ],
+   "title": "Chicago BACP — Shared Housing"
   },
   "https://www.clarkcountynv.gov/business/doing_business_with_clark_county/divisions/regulated_business/short_term_rentals/": {
    "hash": "a7871e1ac84c2524",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "las-vegas",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "las-vegas"
+   ],
    "title": "Clark County STR"
   },
   "https://www.portland.gov/bds/astr-permits/before-you-apply": {
    "hash": "81970feedeb6d93d",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "portland",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "portland"
+   ],
    "title": "Portland STR Program"
   },
   "https://www.nashville.gov/departments/codes/short-term-rentals": {
    "hash": "89381e3d411cd382",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "nashville",
-   "title": "Metro Nashville Codes : STR Permits"
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "nashville"
+   ],
+   "title": "Metro Nashville Codes — STR Permits"
   },
   "https://dallascityhall.com/departments/budget/financialtransparency/Pages/Short-Term-Rentals.aspx": {
    "hash": "4253a19a0f87c3da",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "dallas",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "dallas"
+   ],
    "title": "Dallas STR Registration"
   },
   "https://www.seattle.gov/business-regulations/short-term-rentals": {
    "hash": "88044b98a25e4ff1",
-   "last_seen": "2026-11-27T22:00:15+08:00",
-   "city": "seattle",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "seattle"
+   ],
    "title": "Seattle STR Operator License"
+  },
+  "https://www.azleg.gov/ars/9/00500-39.htm": {
+   "hash": "210111778068ab58",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "phoenix",
+    "arizona(州)"
+   ],
+   "title": "Arizona Revised Statutes 9-500.39 (state preemption)"
+  },
+  "https://finance.lacity.gov/transient-occupancy-tax-requirements": {
+   "hash": "73d2bbfa2ad7b5fd",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "los-angeles"
+   ],
+   "title": "LA Transient Occupancy Tax requirements (Office of Finance)"
+  },
+  "https://www.sandiego.gov/treasurer/taxesfees/tot": {
+   "hash": "ec18a5d1769d7e38",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-diego"
+   ],
+   "title": "San Diego Transient Occupancy Tax (Treasurer)"
+  },
+  "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot": {
+   "hash": "519aae28683011a6",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-francisco"
+   ],
+   "title": "SF Transient Occupancy Tax (Treasurer)"
+  },
+  "https://dlcp.dc.gov/es/node/1840816": {
+   "hash": "f5ae61b9fe24e059",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "washington-dc"
+   ],
+   "title": "DC DLCP fee schedule (STR license)"
+  },
+  "https://dor.georgia.gov/state-hotel-motel-faq": {
+   "hash": "955871f634bef5c8",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "atlanta",
+    "savannah",
+    "georgia(州)"
+   ],
+   "title": "Georgia State Hotel-Motel Fee FAQ"
+  },
+  "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237D/HRS_0237D-0002.htm": {
+   "hash": "80e267ba5afed206",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "honolulu",
+    "hawaii(州)"
+   ],
+   "title": "HRS 237D-2 (TAT rate)"
+  },
+  "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.html": {
+   "hash": "7796b769f9cd1875",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "chicago"
+   ],
+   "title": "Chicago Hotel Accommodations Tax (Finance)"
+  },
+  "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax-reform/what-is-the-state-sales-tax-rate-for-sleeping-rooms-hotel-rooms-motel-rooms-and-similar-accommodations/": {
+   "hash": "e06f34e01bd2de5e",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-orleans",
+    "louisiana(州)"
+   ],
+   "title": "LA La. R.S. 47:302（州销售税，含住宿）"
+  },
+  "https://www.mass.gov/info-details/room-occupancy-excise-tax": {
+   "hash": "defbb572d606a130",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "boston",
+    "massachusetts(州)"
+   ],
+   "title": "Massachusetts Room Occupancy Excise Tax"
+  },
+  "https://www.leg.state.nv.us/NRS/NRS-244.html": {
+   "hash": "f938b3b05ea38f22",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "las-vegas",
+    "nevada(州)"
+   ],
+   "title": "NRS 244 (county STR licensing)"
+  },
+  "https://www.nyc.gov/site/finance/business/business-hotel-room-occupancy-tax.page": {
+   "hash": "09ef992390e479eb",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-york-city"
+   ],
+   "title": "NYC Hotel Room Occupancy Tax (Finance)"
+  },
+  "https://www.ashevillenc.gov/service/apply-for-a-homestay-permit/": {
+   "hash": "9fb928686045f08c",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "asheville"
+   ],
+   "title": "Asheville homestay permit application"
+  },
+  "https://www.portland.gov/revenue/transient-lodgings-tax": {
+   "hash": "0f1ff6af70a12004",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "portland"
+   ],
+   "title": "Portland Transient Lodgings Tax (Revenue)"
+  },
+  "https://www.phila.gov/services/permits-violations-licenses/rent-or-sell-property/rent-your-property-short-term": {
+   "hash": "58a4ec882fe49087",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "philadelphia"
+   ],
+   "title": "Philadelphia Short-Term Rental Licensing"
+  },
+  "https://www.phila.gov/services/payments-assistance-taxes/business-taxes/hotel-tax/": {
+   "hash": "e25cfe0380c9afee",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "philadelphia"
+   ],
+   "title": "Philadelphia Hotel Tax"
+  },
+  "https://www.phila.gov/departments/department-of-licenses-and-inspections/": {
+   "hash": "903f1be1c5660f29",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "philadelphia"
+   ],
+   "title": "Philadelphia L&amp;I"
+  },
+  "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/home-sharing": {
+   "hash": "450e641662e5c832",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "philadelphia",
+    "pennsylvania(州)"
+   ],
+   "title": "PA 72 P.S. § 7201（酒店占用税）"
+  },
+  "https://www.charleston-sc.gov/2317/FAQs": {
+   "hash": "0e5f2255de8eb0f0",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "charleston"
+   ],
+   "title": "Charleston STR FAQs (business license)"
+  },
+  "https://comptroller.texas.gov/taxes/hotel/": {
+   "hash": "49d5d39876b87d6c",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "dallas",
+    "san-antonio",
+    "texas(州)"
+   ],
+   "title": "Texas Hotel Occupancy Tax (Comptroller)"
+  },
+  "https://www.houstontx.gov/ara/20250417.html": {
+   "hash": "c666f9ee83fa147b",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "houston"
+   ],
+   "title": "Houston City Council STR regulations (2025-04-17)"
+  },
+  "https://www.sanantonio.gov/DSD": {
+   "hash": "b995dbe4a014bd86",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-antonio"
+   ],
+   "title": "San Antonio Development Services"
+  },
+  "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.020": {
+   "hash": "0e8849c2d442c591",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "seattle",
+    "washington(州)"
+   ],
+   "title": "RCW 64.37.020 (STR definitions)"
+  },
+  "https://www.azleg.gov/ars/42/05010.htm": {
+   "hash": "f926cc0b320b5a3a",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "arizona(州)"
+   ],
+   "title": "AZ — A.R.S. § 42-5010(A)(2)(a)、§ 42-5070"
+  },
+  "https://www.azleg.gov/ars/42/05042.htm": {
+   "hash": "52bab7e6784e1975",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "arizona(州)"
+   ],
+   "title": "AZ — A.R.S. § 42-5042"
+  },
+  "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=7280": {
+   "hash": "092e87cc918ad9a6",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "california(州)"
+   ],
+   "title": "CA — Cal. Rev. & Tax. Code § 7280(a)"
+  },
+  "https://tax.colorado.gov/sales-tax-guide": {
+   "hash": "9ae4d6f126d75487",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "colorado(州)"
+   ],
+   "title": "CO — C.R.S. § 39-26-104"
+  },
+  "https://otr.cfo.dc.gov/release/otr-tax-notice-2023-01-sales-and-use-tax-rate-increase-transient-accommodations": {
+   "hash": "a2ad7ccaa9748852",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "district-of-columbia(州)"
+   ],
+   "title": "DC — D.C. Code § 47-2002（transient accommodations）"
+  },
+  "https://code.dccouncil.gov/us/dc/council/code/sections/30-201.08": {
+   "hash": "42e5b58bba493a88",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "district-of-columbia(州)"
+   ],
+   "title": "DC — D.C. Code § 30-201.08"
+  },
+  "https://www.flsenate.gov/Laws/Statutes/2024/509.032": {
+   "hash": "cabd63aa6d8a45f5",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "florida(州)"
+   ],
+   "title": "FL — Fla. Stat. § 509.032(7)"
+  },
+  "https://www.flsenate.gov/Laws/Statutes/2024/212.03": {
+   "hash": "22314955a2fafc67",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "florida(州)"
+   ],
+   "title": "FL — Fla. Stat. § 212.03"
+  },
+  "https://www.flsenate.gov/Laws/Statutes/2024/509.241": {
+   "hash": "ca0012e6673a4b7f",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "florida(州)"
+   ],
+   "title": "FL — Fla. Stat. § 509.241"
+  },
+  "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237/HRS_0237-0013.htm": {
+   "hash": "13da15c0a8ae1faf",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "hawaii(州)"
+   ],
+   "title": "HI — HRS § 237-13"
+  },
+  "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=589&ChapterID=8&Print=True": {
+   "hash": "76c702c81fe36d59",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "illinois(州)"
+   ],
+   "title": "IL — 35 ILCS 145/3(a)"
+  },
+  "https://tax.nv.gov/tax-types/lodging-tax/": {
+   "hash": "a21b1df1f48b8d21",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "nevada(州)"
+   ],
+   "title": "NV — NRS 244.35356 / 州 lodging tax"
+  },
+  "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm": {
+   "hash": "7c91c7206fdeaf7f",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-york(州)"
+   ],
+   "title": "NY — N.Y. Tax Law § 1105(e)（酒店占用税）"
+  },
+  "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/hotel_and_motel_occupancy.htm": {
+   "hash": "46a7fdc1c4848828",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "new-york(州)"
+   ],
+   "title": "NY — N.Y. Tax Law（NYC 单元费）"
+  },
+  "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates": {
+   "hash": "fbfc93b6d0b8927c",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "north-carolina(州)"
+   ],
+   "title": "NC — N.C. Gen. Stat. § 105-164.4"
+  },
+  "https://www.oregon.gov/DOR/programs/businesses/Pages/lodging.aspx": {
+   "hash": "98e70072699ef508",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "oregon(州)"
+   ],
+   "title": "OR — ORS 320.305 / OAR 150-320-0042"
+  },
+  "https://www.scstatehouse.gov/code/t12c036.php": {
+   "hash": "5c42d39d15948541",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "south-carolina(州)"
+   ],
+   "title": "SC — S.C. Code § 12-36-920(A)"
+  },
+  "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1020&GA=110": {
+   "hash": "3d9d048197b90c37",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "tennessee(州)"
+   ],
+   "title": "TN — Tenn. Code Ann. §§ 13-7-601 to 13-7-606（2018 Tenn. Acts ch. 972，2018-05-17 生效）"
+  },
+  "https://www.tn.gov/revenue/taxes/sales-and-use-tax.html": {
+   "hash": "8a253c70eceb4d07",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "tennessee(州)"
+   ],
+   "title": "TN — Tenn. Code Ann. § 67-6-102"
+  },
+  "https://dor.wa.gov/taxes-rates/retail-sales-tax": {
+   "hash": "4437f6ba09880d88",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "washington(州)"
+   ],
+   "title": "WA — RCW 82.08（零售销售税）"
+  },
+  "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.050": {
+   "hash": "acfd0a699afec4ae",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "washington(州)"
+   ],
+   "title": "WA — RCW 64.37.050"
+  },
+  "https://sfplanning.org/str/faqs-short-term-rentals": {
+   "hash": "dca65696cc7d7059",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "san-francisco"
+   ],
+   "title": "台账引用（data/verified.json）"
+  },
+  "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals/Short-term-rental-FAQ": {
+   "hash": "1b1d88cf3f827cb5",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "denver"
+   ],
+   "title": "台账引用（data/verified.json）"
+  },
+  "https://www.austintexas.gov/financial-services/hotel-and-rental-tax": {
+   "hash": "e352f3c7644551e2",
+   "last_seen": "2026-11-28T16:52:20+08:00",
+   "owners": [
+    "austin"
+   ],
+   "title": "台账引用（data/verified.json）"
   }
  }
 }

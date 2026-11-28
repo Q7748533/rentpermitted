@@ -1,6 +1,6 @@
 {
- "_purpose": "每个城市页声明的官方来源，供引文核验",
- "generated_from": "各页 Official Resources 区块",
+ "_purpose": "每个城市页与州页声明的官方来源，供引文核验与变更监控",
+ "generated_from": "各页 Official Resources 区块 + 正文外链 + data/sources_extra.json + data/state_law.json",
  "cities": [
   {
    "state": "arizona",
@@ -10,8 +10,13 @@
     {
      "url": "https://www.phoenix.gov/administration/departments/pdd/registration-licensing/short-term-rental-registry.html",
      "title": "Phoenix STR Licensing"
+    },
+    {
+     "url": "https://www.azleg.gov/ars/9/00500-39.htm",
+     "title": "Arizona Revised Statutes 9-500.39 (state preemption)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "arizona",
@@ -20,17 +25,18 @@
    "sources": [
     {
      "url": "https://www.scottsdaleaz.gov/codes-and-ordinances/vacation-and-short-term-rentals",
-     "title": "City of Scottsdale : STR Licensing"
+     "title": "City of Scottsdale — STR Licensing"
     },
     {
      "url": "https://aztaxes.gov/",
-     "title": "Arizona Department of Revenue : TPT"
+     "title": "Arizona Department of Revenue — TPT"
     },
     {
      "url": "https://www.scottsdaleaz.gov/codes/short-term-rentals",
      "title": "Scottsdale STR Ordinance"
     }
-   ]
+   ],
+   "how": "official-resources"
   },
   {
    "state": "california",
@@ -40,8 +46,13 @@
     {
      "url": "https://planning.lacity.gov/node/133665",
      "title": "LA Home-Sharing"
+    },
+    {
+     "url": "https://finance.lacity.gov/transient-occupancy-tax-requirements",
+     "title": "LA Transient Occupancy Tax requirements (Office of Finance)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "california",
@@ -51,8 +62,13 @@
     {
      "url": "https://www.sandiego.gov/treasurer/short-term-residential-occupancy",
      "title": "San Diego STR Ordinance"
+    },
+    {
+     "url": "https://www.sandiego.gov/treasurer/taxesfees/tot",
+     "title": "San Diego Transient Occupancy Tax (Treasurer)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "california",
@@ -62,8 +78,17 @@
     {
      "url": "https://www.sf.gov/departments/office-short-term-rentals",
      "title": "SF STR Office"
+    },
+    {
+     "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+     "title": "SF Transient Occupancy Tax (Treasurer)"
+    },
+    {
+     "url": "https://sfplanning.org/str/faqs-short-term-rentals",
+     "title": "台账引用（data/verified.json）"
     }
-   ]
+   ],
+   "how": "official-resources +extra +ledger"
   },
   {
    "state": "colorado",
@@ -72,7 +97,7 @@
    "sources": [
     {
      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals",
-     "title": "Denver Excise &amp; Licenses : STR"
+     "title": "Denver Excise &amp; Licenses — STR"
     },
     {
      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals",
@@ -81,8 +106,13 @@
     {
      "url": "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic97_ShortTermRentals.pdf",
      "title": "Denver Lodger&#x27;s Tax Information"
+    },
+    {
+     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals/Short-term-rental-FAQ",
+     "title": "台账引用（data/verified.json）"
     }
-   ]
+   ],
+   "how": "official-resources +ledger"
   },
   {
    "state": "district-of-columbia",
@@ -92,8 +122,13 @@
     {
      "url": "https://dcra.dc.gov/short-term-rentals",
      "title": "DC STR Licensing"
+    },
+    {
+     "url": "https://dlcp.dc.gov/es/node/1840816",
+     "title": "DC DLCP fee schedule (STR license)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "florida",
@@ -102,13 +137,14 @@
    "sources": [
     {
      "url": "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/",
-     "title": "Miami Beach : STR Information"
+     "title": "Miami Beach — STR Information"
     },
     {
      "url": "https://www.miamidade.gov/",
-     "title": "Miami-Dade County : Certificate of Use"
+     "title": "Miami-Dade County — Certificate of Use"
     }
-   ]
+   ],
+   "how": "official-resources"
   },
   {
    "state": "florida",
@@ -117,7 +153,7 @@
    "sources": [
     {
      "url": "https://www.orlando.gov/Initiatives/Home-Sharing-Registration",
-     "title": "City of Orlando : Short-Term Rentals"
+     "title": "City of Orlando — Short-Term Rentals"
     },
     {
      "url": "https://www.orangecountyfl.net/",
@@ -125,9 +161,10 @@
     },
     {
      "url": "https://www.myfloridalicense.com/",
-     "title": "Florida DBPR : Vacation Rentals"
+     "title": "Florida DBPR — Vacation Rentals"
     }
-   ]
+   ],
+   "how": "official-resources"
   },
   {
    "state": "georgia",
@@ -137,8 +174,13 @@
     {
      "url": "https://www.atlantaga.gov/government/departments/city-planning/office-of-buildings/short-term-rentals",
      "title": "Atlanta STR Permit"
+    },
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "Georgia State Hotel-Motel Fee FAQ"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "georgia",
@@ -148,8 +190,13 @@
     {
      "url": "https://www.savannahga.gov/1637/Short-Term-Vacation-Rentals",
      "title": "Savannah STR Program"
+    },
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "Georgia State Hotel-Motel Fee FAQ"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "hawaii",
@@ -158,9 +205,14 @@
    "sources": [
     {
      "url": "https://www.honolulu.gov/dpp/permitting/short-term-rentals.html",
-     "title": "Honolulu DPP : STR"
+     "title": "Honolulu DPP — STR"
+    },
+    {
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237D/HRS_0237D-0002.htm",
+     "title": "HRS 237D-2 (TAT rate)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "illinois",
@@ -169,9 +221,14 @@
    "sources": [
     {
      "url": "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html",
-     "title": "Chicago BACP : Shared Housing"
+     "title": "Chicago BACP — Shared Housing"
+    },
+    {
+     "url": "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.html",
+     "title": "Chicago Hotel Accommodations Tax (Finance)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "louisiana",
@@ -181,8 +238,13 @@
     {
      "url": "https://nola.gov/short-term-rentals/",
      "title": "New Orleans STR Administration"
+    },
+    {
+     "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax-reform/what-is-the-state-sales-tax-rate-for-sleeping-rooms-hotel-rooms-motel-rooms-and-similar-accommodations/",
+     "title": "LA La. R.S. 47:302（州销售税，含住宿）"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "massachusetts",
@@ -192,8 +254,13 @@
     {
      "url": "https://www.boston.gov/departments/inspectional-services/short-term-rentals",
      "title": "Boston STR Registration"
+    },
+    {
+     "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+     "title": "Massachusetts Room Occupancy Excise Tax"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "nevada",
@@ -203,8 +270,13 @@
     {
      "url": "https://www.clarkcountynv.gov/business/doing_business_with_clark_county/divisions/regulated_business/short_term_rentals/",
      "title": "Clark County STR"
+    },
+    {
+     "url": "https://www.leg.state.nv.us/NRS/NRS-244.html",
+     "title": "NRS 244 (county STR licensing)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "new-york",
@@ -214,8 +286,13 @@
     {
      "url": "https://www.nyc.gov/site/specialenforcement/registration-law/registration.page",
      "title": "NYC OSE"
+    },
+    {
+     "url": "https://www.nyc.gov/site/finance/business/business-hotel-room-occupancy-tax.page",
+     "title": "NYC Hotel Room Occupancy Tax (Finance)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "north-carolina",
@@ -225,8 +302,13 @@
     {
      "url": "https://www.ashevillenc.gov/department/development-services/homestays/",
      "title": "Asheville Homestay Program"
+    },
+    {
+     "url": "https://www.ashevillenc.gov/service/apply-for-a-homestay-permit/",
+     "title": "Asheville homestay permit application"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "north-carolina",
@@ -235,21 +317,22 @@
    "sources": [
     {
      "url": "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development",
-     "title": "City of Charlotte : Planning, Design &amp; Development"
+     "title": "City of Charlotte — Planning, Design &amp; Development"
     },
     {
      "url": "https://library.municode.com/nc/charlotte/codes/code_of_ordinances",
-     "title": "Municode : Charlotte Code of Ordinances (UDO)"
+     "title": "Municode — Charlotte Code of Ordinances (UDO)"
     },
     {
      "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/rentals-accommodations",
-     "title": "NC Department of Revenue : Rentals &amp; Accommodations"
+     "title": "NC Department of Revenue — Rentals &amp; Accommodations"
     },
     {
      "url": "https://tax.mecknc.gov/",
      "title": "Mecklenburg County Tax Office"
     }
-   ]
+   ],
+   "how": "official-resources"
   },
   {
    "state": "oregon",
@@ -259,14 +342,37 @@
     {
      "url": "https://www.portland.gov/bds/astr-permits/before-you-apply",
      "title": "Portland STR Program"
+    },
+    {
+     "url": "https://www.portland.gov/revenue/transient-lodgings-tax",
+     "title": "Portland Transient Lodgings Tax (Revenue)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "pennsylvania",
    "city": "philadelphia",
    "page": "/pennsylvania/philadelphia",
-   "sources": []
+   "sources": [
+    {
+     "url": "https://www.phila.gov/services/permits-violations-licenses/rent-or-sell-property/rent-your-property-short-term",
+     "title": "Philadelphia Short-Term Rental Licensing"
+    },
+    {
+     "url": "https://www.phila.gov/services/payments-assistance-taxes/business-taxes/hotel-tax/",
+     "title": "Philadelphia Hotel Tax"
+    },
+    {
+     "url": "https://www.phila.gov/departments/department-of-licenses-and-inspections/",
+     "title": "Philadelphia L&amp;I"
+    },
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/home-sharing",
+     "title": "PA 72 P.S. § 7201（酒店占用税）"
+    }
+   ],
+   "how": "body-anchors(缺 official-resources 区块) +extra"
   },
   {
    "state": "south-carolina",
@@ -276,8 +382,13 @@
     {
      "url": "https://www.charleston-sc.gov/144/Short-Term-Rentals",
      "title": "Charleston STR Program"
+    },
+    {
+     "url": "https://www.charleston-sc.gov/2317/FAQs",
+     "title": "Charleston STR FAQs (business license)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "tennessee",
@@ -286,7 +397,7 @@
    "sources": [
     {
      "url": "https://www.nashville.gov/departments/codes/short-term-rentals",
-     "title": "Metro Nashville Codes : STR Permits"
+     "title": "Metro Nashville Codes — STR Permits"
     },
     {
      "url": "https://www.nashville.gov/departments/codes/short-term-rentals/frequently-asked-questions",
@@ -296,7 +407,8 @@
      "url": "https://www.nashville.gov/departments/finance/division-accounts/collections/pay-hotel-occupancy-privilege-tax",
      "title": "Hotel Occupancy Tax Payment"
     }
-   ]
+   ],
+   "how": "official-resources"
   },
   {
    "state": "texas",
@@ -305,7 +417,7 @@
    "sources": [
     {
      "url": "https://www.austintexas.gov/department/short-term-rentals",
-     "title": "Austin Development Services : STR Licensing"
+     "title": "Austin Development Services — STR Licensing"
     },
     {
      "url": "https://abc.austintexas.gov/",
@@ -313,9 +425,14 @@
     },
     {
      "url": "https://library.municode.com/tx/austin/codes/code_of_ordinances",
-     "title": "City of Austin Code : STR Ordinance"
+     "title": "City of Austin Code — STR Ordinance"
+    },
+    {
+     "url": "https://www.austintexas.gov/financial-services/hotel-and-rental-tax",
+     "title": "台账引用（data/verified.json）"
     }
-   ]
+   ],
+   "how": "official-resources +ledger"
   },
   {
    "state": "texas",
@@ -325,8 +442,13 @@
     {
      "url": "https://dallascityhall.com/departments/budget/financialtransparency/Pages/Short-Term-Rentals.aspx",
      "title": "Dallas STR Registration"
+    },
+    {
+     "url": "https://comptroller.texas.gov/taxes/hotel/",
+     "title": "Texas Hotel Occupancy Tax (Comptroller)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "texas",
@@ -336,14 +458,33 @@
     {
      "url": "https://www.houstontx.gov/ara/",
      "title": "Houston STR Registration"
+    },
+    {
+     "url": "https://www.houstontx.gov/ara/20250417.html",
+     "title": "Houston City Council STR regulations (2025-04-17)"
     }
-   ]
+   ],
+   "how": "official-resources +extra"
   },
   {
    "state": "texas",
    "city": "san-antonio",
    "page": "/texas/san-antonio",
-   "sources": []
+   "sources": [
+    {
+     "url": "https://docsonline.sanantonio.gov/FileUploads/DSD/STRApplicationPermitsEnforcement.pdf",
+     "title": "San Antonio STR Permit Application &amp; Rules (PDF)"
+    },
+    {
+     "url": "https://www.sanantonio.gov/DSD",
+     "title": "San Antonio Development Services"
+    },
+    {
+     "url": "https://comptroller.texas.gov/taxes/hotel/",
+     "title": "Texas Hotel Occupancy Tax"
+    }
+   ],
+   "how": "body-anchors(缺 official-resources 区块)"
   },
   {
    "state": "washington",
@@ -353,6 +494,247 @@
     {
      "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
      "title": "Seattle STR Operator License"
+    },
+    {
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.020",
+     "title": "RCW 64.37.020 (STR definitions)"
+    }
+   ],
+   "how": "official-resources +extra"
+  }
+ ],
+ "states": [
+  {
+   "state": "arizona",
+   "page": "/arizona",
+   "sources": [
+    {
+     "url": "https://www.azleg.gov/ars/9/00500-39.htm",
+     "title": "AZ — A.R.S. § 9-500.39"
+    },
+    {
+     "url": "https://www.azleg.gov/ars/42/05010.htm",
+     "title": "AZ — A.R.S. § 42-5010(A)(2)(a)、§ 42-5070"
+    },
+    {
+     "url": "https://www.azleg.gov/ars/42/05042.htm",
+     "title": "AZ — A.R.S. § 42-5042"
+    }
+   ]
+  },
+  {
+   "state": "california",
+   "page": "/california",
+   "sources": [
+    {
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=7280",
+     "title": "CA — Cal. Rev. & Tax. Code § 7280(a)"
+    }
+   ]
+  },
+  {
+   "state": "colorado",
+   "page": "/colorado",
+   "sources": [
+    {
+     "url": "https://tax.colorado.gov/sales-tax-guide",
+     "title": "CO — C.R.S. § 39-26-104"
+    }
+   ]
+  },
+  {
+   "state": "district-of-columbia",
+   "page": "/district-of-columbia",
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/release/otr-tax-notice-2023-01-sales-and-use-tax-rate-increase-transient-accommodations",
+     "title": "DC — D.C. Code § 47-2002（transient accommodations）"
+    },
+    {
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/30-201.08",
+     "title": "DC — D.C. Code § 30-201.08"
+    }
+   ]
+  },
+  {
+   "state": "florida",
+   "page": "/florida",
+   "sources": [
+    {
+     "url": "https://www.flsenate.gov/Laws/Statutes/2024/509.032",
+     "title": "FL — Fla. Stat. § 509.032(7)"
+    },
+    {
+     "url": "https://www.flsenate.gov/Laws/Statutes/2024/212.03",
+     "title": "FL — Fla. Stat. § 212.03"
+    },
+    {
+     "url": "https://www.flsenate.gov/Laws/Statutes/2024/509.241",
+     "title": "FL — Fla. Stat. § 509.241"
+    }
+   ]
+  },
+  {
+   "state": "georgia",
+   "page": "/georgia",
+   "sources": [
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "GA — Ga. Comp. R. & Regs. 560-13-2-.01（State Hotel-Motel Fee）"
+    }
+   ]
+  },
+  {
+   "state": "hawaii",
+   "page": "/hawaii",
+   "sources": [
+    {
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237D/HRS_0237D-0002.htm",
+     "title": "HI — HRS § 237D-2(e)"
+    },
+    {
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237/HRS_0237-0013.htm",
+     "title": "HI — HRS § 237-13"
+    }
+   ]
+  },
+  {
+   "state": "illinois",
+   "page": "/illinois",
+   "sources": [
+    {
+     "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=589&ChapterID=8&Print=True",
+     "title": "IL — 35 ILCS 145/3(a)"
+    }
+   ]
+  },
+  {
+   "state": "louisiana",
+   "page": "/louisiana",
+   "sources": [
+    {
+     "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax-reform/what-is-the-state-sales-tax-rate-for-sleeping-rooms-hotel-rooms-motel-rooms-and-similar-accommodations/",
+     "title": "LA — La. R.S. 47:302（州销售税，含住宿）"
+    }
+   ]
+  },
+  {
+   "state": "massachusetts",
+   "page": "/massachusetts",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax",
+     "title": "MA — M.G.L. c. 64G § 3"
+    }
+   ]
+  },
+  {
+   "state": "nevada",
+   "page": "/nevada",
+   "sources": [
+    {
+     "url": "https://www.leg.state.nv.us/NRS/NRS-244.html",
+     "title": "NV — NRS 244.35351–244.35356（2021 AB 363）"
+    },
+    {
+     "url": "https://tax.nv.gov/tax-types/lodging-tax/",
+     "title": "NV — NRS 244.35356 / 州 lodging tax"
+    }
+   ]
+  },
+  {
+   "state": "new-york",
+   "page": "/new-york",
+   "sources": [
+    {
+     "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm",
+     "title": "NY — N.Y. Tax Law § 1105(e)（酒店占用税）"
+    },
+    {
+     "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/hotel_and_motel_occupancy.htm",
+     "title": "NY — N.Y. Tax Law（NYC 单元费）"
+    }
+   ]
+  },
+  {
+   "state": "north-carolina",
+   "page": "/north-carolina",
+   "sources": [
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+     "title": "NC — N.C. Gen. Stat. § 105-164.4"
+    }
+   ]
+  },
+  {
+   "state": "oregon",
+   "page": "/oregon",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/DOR/programs/businesses/Pages/lodging.aspx",
+     "title": "OR — ORS 320.305 / OAR 150-320-0042"
+    }
+   ]
+  },
+  {
+   "state": "pennsylvania",
+   "page": "/pennsylvania",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/home-sharing",
+     "title": "PA — 72 P.S. § 7201（酒店占用税）"
+    }
+   ]
+  },
+  {
+   "state": "south-carolina",
+   "page": "/south-carolina",
+   "sources": [
+    {
+     "url": "https://www.scstatehouse.gov/code/t12c036.php",
+     "title": "SC — S.C. Code § 12-36-920(A)"
+    }
+   ]
+  },
+  {
+   "state": "tennessee",
+   "page": "/tennessee",
+   "sources": [
+    {
+     "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1020&GA=110",
+     "title": "TN — Tenn. Code Ann. §§ 13-7-601 to 13-7-606（2018 Tenn. Acts ch. 972，2018-05-17 生效）"
+    },
+    {
+     "url": "https://www.tn.gov/revenue/taxes/sales-and-use-tax.html",
+     "title": "TN — Tenn. Code Ann. § 67-6-102"
+    }
+   ]
+  },
+  {
+   "state": "texas",
+   "page": "/texas",
+   "sources": [
+    {
+     "url": "https://comptroller.texas.gov/taxes/hotel/",
+     "title": "TX — Tex. Tax Code ch. 351（州 HOTA）"
+    }
+   ]
+  },
+  {
+   "state": "washington",
+   "page": "/washington",
+   "sources": [
+    {
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.020",
+     "title": "WA — RCW ch. 64.37（2019 c 346）"
+    },
+    {
+     "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "title": "WA — RCW 82.08（零售销售税）"
+    },
+    {
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=64.37.050",
+     "title": "WA — RCW 64.37.050"
     }
    ]
   }
