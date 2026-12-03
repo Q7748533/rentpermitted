@@ -1,179 +1,222 @@
 {
-  "_meta": {
-    "updated": "2026-11-28",
-    "source": "GSC 2026-08-27~2026-11-26（58 点击 / 23 116 展示）＋ 每页 At-a-Glance 表",
-    "rule": "标题按该城实际被搜的词写（城市 + STR + 该城最高的那个意图词）；数字只用页面上已有的；4 项未核实数字（LA 费用、Nashville 税、Seattle 税、Cook County 1%）不进标题",
-    "apply_with": "python tools/apply_meta.py --apply（--check 只比对）"
+ "_meta": {
+  "updated": "2026-11-28",
+  "source": "GSC 2026-08-27~2026-11-26（58 点击 / 23 116 展示）＋ 每页 At-a-Glance 表",
+  "rule": "标题按该城实际被搜的词写（城市 + STR + 该城最高的那个意图词）；数字只用页面上已有的；4 项未核实数字（LA 费用、Nashville 税、Seattle 税、Cook County 1%）不进标题",
+  "apply_with": "python tools/apply_meta.py --apply（--check 只比对）"
+ },
+ "pages": {
+  "": {
+   "title": "RentPermitted | Short-Term Rental Rules, Every US City"
   },
-  "pages": {
-    "": {
-      "title": "RentPermitted | Short-Term Rental Rules, Every US City"
-    },
-    "about": {
-      "title": "About RentPermitted | Independent STR Regulation Research",
-      "description": "RentPermitted tracks STR regulations in 28 US cities across 19 states. Independent research, cross-referenced against official government sources."
-    },
-    "contact": {
-      "title": "Contact RentPermitted | Corrections & Regulatory Updates",
-      "description": "Contact RentPermitted for corrections, regulatory updates, or questions about short-term rental rules in 28 US cities. Response within 48 hours."
-    },
-
-    "arizona/phoenix": {
-      "title": "Phoenix STR License: $250/yr, No Night Cap & 12.57% Tax",
-      "description": "Phoenix STR: $250/yr city license + AZ TPT. No night cap, no primary-residence rule. ~12.57% combined tax. SB1350 limits what cities can ban.",
-      "h1": "Phoenix, AZ Short-Term Rental License, Fees & Rules"
-    },
-    "arizona/scottsdale": {
-      "title": "Scottsdale STR License: $250/yr, TPT & SB1350 Limits",
-      "h1": "Scottsdale, AZ Short-Term Rental License, Fees & Rules"
-    },
-    "california/los-angeles": {
-      "title": "Los Angeles Home-Sharing Permit: Rules, Fees & 120-Day Cap",
-      "description": "LA home-sharing: primary residence + 120-day cap, $183 registration (post-Feb 2026), 14% transient occupancy tax. Fees and enforcement inside.",
-      "h1": "Los Angeles, CA Home-Sharing & Short-Term Rental Rules"
-    },
-    "california/san-diego": {
-      "title": "San Diego STRO License: Tiers, TOT Zones & 20-Day Cap",
-      "description": "San Diego STRO: 4-tier license $193 / $284 / $1,129. TOT 11.75%-13.75% by zone. 20-day cap for owner-occupied whole-home rentals.",
-      "h1": "San Diego, CA Short-Term Rental (STRO) Rules"
-    },
-    "california/san-francisco": {
-      "title": "San Francisco STR: Airbnb Legal? $925 Certificate, 90 Days",
-      "description": "SF STR: primary residence required, 90-day cap on unhosted rentals, $925 STR certificate, 14% TOT. Hosted rentals have no cap.",
-      "h1": "San Francisco, CA Short-Term Rental Rules"
-    },
-    "colorado/denver": {
-      "title": "Denver STR License: $150 First Year, Primary Home Required",
-      "description": "Denver STR: primary residence only, $150 year one ($50 + $100/yr), 14.75% total tax (10.75% Lodger's + 4% state), one license per person.",
-      "h1": "Denver, CO Short-Term Rental License, Fees & Rules"
-    },
-    "district-of-columbia/washington-dc": {
-      "title": "Washington DC STR License Cost: Fees, 90-Day Cap & Tax",
-      "description": "DC STR: primary residence + 90-day cap, $99/2-year license (DLCP), 15.95% tax (temporary to 2027-03-30), Homestead Deduction required. Full fee breakdown and rules.",
-      "h1": "Washington, DC Short-Term Rental License, Fees & Rules"
-    },
-    "florida/miami-beach": {
-      "title": "Miami Beach STR: Resort Tax 13%, BTR Zoning Rules",
-      "h1": "Miami Beach, FL Short-Term Rental Rules"
-    },
-    "florida/orlando": {
-      "title": "Orlando STR Zoning: Whole-Home Banned, Home Share Rules",
-      "description": "Orlando: entire-home rentals of 1-29 days are NOT permitted. Home Share only (owner-occupied, half the bedrooms max). 6% TDT + 6% sales tax.",
-      "h1": "Orlando, FL Short-Term Rental Zoning & Home-Share Rules"
-    },
-    "georgia/atlanta": {
-      "title": "Atlanta STR License: $150/yr, 2-Unit Cap, Primary Home",
-      "h1": "Atlanta, GA Short-Term Rental License, Fees & Rules"
-    },
-    "georgia/savannah": {
-      "title": "Savannah STR Permit: $400 + $250/yr, Historic District",
-      "description": "Savannah STR: $400 certificate + $250/yr renewal, 15% total tax (8% local + 7% state), Historic District zoning, 3 strikes = revocation.",
-      "h1": "Savannah, GA Short-Term Rental Permit & Rules"
-    },
-    "hawaii/honolulu": {
-      "title": "Honolulu STR Registration: $1,000 NUC, 18.5% Tax",
-      "description": "Honolulu STR: NUC or B&B permit, $1,000 initial + $500/yr renewal, ~18.5% tax (11% TAT + 3% OTAT + 4.5% GET). Resort zones only.",
-      "h1": "Honolulu, HI Short-Term Rental Registration & Rules"
-    },
-    "illinois/chicago": {
-      "title": "Chicago STR License: $250/yr, 11.5% Tax, No Night Cap",
-      "h1": "Chicago, IL Short-Term Rental License, Fees & Rules"
-    },
-    "louisiana/new-orleans": {
-      "title": "New Orleans STR Permit: NSTR Lottery, CSTR Fees, FQ Ban",
-      "h1": "New Orleans, LA Short-Term Rental Permit & Rules"
-    },
-    "massachusetts/boston": {
-      "title": "Boston STR Registration: $25-$200, 14.95% Tax, 9 Months",
-      "h1": "Boston, MA Short-Term Rental Registration & Rules"
-    },
-    "nevada/las-vegas": {
-      "title": "Las Vegas STR License: $945 Year One, Clark County Tax",
-      "h1": "Las Vegas, NV Short-Term Rental License, Fees & Rules"
-    },
-    "new-york/new-york-city": {
-      "title": "NYC Airbnb Rules: 30-Day Minimum, $145 Fee, Is It Legal?",
-      "description": "NYC: entire-apartment rentals under 30 days are banned. Host must be present, 2 guests max, $145/2yr OSE registration, ~14.75% tax.",
-      "h1": "New York City, NY Short-Term Rental (Airbnb) Rules"
-    },
-    "north-carolina/asheville": {
-      "title": "Asheville Airbnb & STR Laws 2026: Homestay Permit Guide",
-      "description": "Asheville STRs: homestay-only. $200/year permit, on-site owner required, 2BR max, ~16.75% total tax. Rules and application steps for hosts.",
-      "h1": "Asheville Airbnb & STR Laws 2026: Homestay Permit Guide"
-    },
-    "north-carolina/charlotte": {
-      "title": "Charlotte NC STR License: Business License & 15.25% Tax",
-      "h1": "Charlotte, NC Short-Term Rental License, Fees & Rules"
-    },
-    "oregon/portland": {
-      "title": "Portland OR STR Permit: Type A/B Fees & 11.5% TLT",
-      "h1": "Portland, OR Short-Term Rental Permit & Rules"
-    },
-    "pennsylvania/philadelphia": {
-      "title": "Philadelphia STR License: Limited Lodging vs Visitor Accom",
-      "h1": "Philadelphia, PA Short-Term Rental License & Rules"
-    },
-    "south-carolina/charleston": {
-      "title": "Charleston SC STR License: $595 or $1,845, 14% Tax",
-      "h1": "Charleston, SC Short-Term Rental License, Fees & Rules"
-    },
-    "tennessee/nashville": {
-      "title": "Nashville Airbnb Permit: Type 1-4 Rules, $313/yr Fee",
-      "description": "Nashville Type 2 permits frozen since 2015, non-transferable, commercial zones only. $313/year fee is cheap — getting a permit is the problem.",
-      "h1": "Nashville, TN Short-Term Rental (Airbnb) Permit Rules"
-    },
-    "texas/austin": {
-      "title": "Austin STR License: $736.60, 17% Tax, July 1 Enforcement",
-      "h1": "Austin, TX Short-Term Rental License, Fees & Rules"
-    },
-    "texas/dallas": {
-      "title": "Dallas Airbnb Regulations: $285/yr, 13% HOT, No Cap",
-      "h1": "Dallas, TX Short-Term Rental (Airbnb) Rules"
-    },
-    "texas/houston": {
-      "title": "Houston STR Registration: No Caps, No Primary Home, 13% HOT",
-      "description": "Houston STR: $275/year registration + $33.10 admin fee. No night cap, no density cap, no primary-residence rule. 13% HOT (7% city + 6% state).",
-      "h1": "Houston, TX Short-Term Rental License & Rules"
-    },
-    "texas/san-antonio": {
-      "title": "San Antonio STR Permit: Type 1 $300, Type 2 $450",
-      "h1": "San Antonio, TX Short-Term Rental Permit & Rules"
-    },
-    "washington/seattle": {
-      "title": "Seattle STR License: $75/yr, 2 Units, ADU Airbnb Rules",
-      "h1": "Seattle, WA Short-Term Rental License & ADU Rules"
-    },
-
-    "arizona": {
-      "title": "Arizona STR Laws: Phoenix & Scottsdale Compared",
-      "description": "Compare STR rules across Phoenix and Scottsdale, Arizona. License fees, tax rates, night caps, and operating rules. Verified May 2026."
-    },
-    "california": { "title": "California STR Laws: LA, San Diego & SF Compared" },
-    "colorado": { "title": "Colorado STR Laws: Denver Rules & State Overview" },
-    "district-of-columbia": { "title": "Washington DC STR Laws: City Rules & Fees" },
-    "florida": {
-      "title": "Florida STR Laws: Miami Beach & Orlando Compared",
-      "description": "Compare STR rules across Miami Beach and Orlando, Florida. License fees, tax rates, and operating rules. Verified May 2026."
-    },
-    "georgia": {
-      "title": "Georgia STR Laws: Atlanta & Savannah Compared",
-      "description": "Compare STR rules across Atlanta and Savannah, Georgia. License fees, tax rates, and operating rules. Verified May 2026."
-    },
-    "hawaii": { "title": "Hawaii STR Laws: Honolulu Rules & TAT/GET Tax" },
-    "illinois": { "title": "Illinois STR Laws: Chicago Rules & State Overview" },
-    "louisiana": { "title": "Louisiana STR Laws: New Orleans Rules & Fees" },
-    "massachusetts": { "title": "Massachusetts STR Laws: Boston Rules & Statewide Overview" },
-    "nevada": { "title": "Nevada STR Laws: Las Vegas Rules & Clark County Tax" },
-    "new-york": { "title": "New York STR Laws: NYC Hosted-Only Rules & Overview" },
-    "north-carolina": { "title": "North Carolina STR Laws: Asheville & Charlotte" },
-    "oregon": { "title": "Oregon STR Laws: Portland Permit Rules & TLT" },
-    "pennsylvania": { "title": "Pennsylvania STR Laws: Philadelphia Rules & Tax" },
-    "south-carolina": { "title": "South Carolina STR Laws: Charleston Rules & Fees" },
-    "tennessee": { "title": "Tennessee STR Laws: Nashville Permit Rules & Fees" },
-    "texas": {
-      "title": "Texas STR Laws: Austin, Dallas, Houston & San Antonio",
-      "description": "Compare STR rules across 4 Texas cities: Austin, Dallas, Houston, San Antonio. License fees, tax rates, and operating rules. Verified May 2026."
-    },
-    "washington": { "title": "Washington STR Laws: Seattle Rules & Lodging Tax" }
+  "about": {
+   "title": "About RentPermitted | Independent STR Regulation Research",
+   "description": "RentPermitted tracks STR regulations in 28 US cities across 19 states. Independent research, cross-referenced against official government sources."
+  },
+  "contact": {
+   "title": "Contact RentPermitted | Corrections & Regulatory Updates",
+   "description": "Contact RentPermitted for corrections, regulatory updates, or questions about short-term rental rules in 28 US cities. Response within 48 hours."
+  },
+  "arizona/phoenix": {
+   "title": "Phoenix STR License: $250/yr, No Night Cap & 12.57% Tax",
+   "description": "Phoenix STR: $250/yr city license + AZ TPT. No night cap, no primary-residence rule. ~12.57% combined tax. SB1350 limits what cities can ban.",
+   "h1": "Phoenix, AZ Short-Term Rental License, Fees & Rules"
+  },
+  "arizona/scottsdale": {
+   "title": "Scottsdale STR License: $250/yr, TPT & SB1350 Limits",
+   "h1": "Scottsdale, AZ Short-Term Rental License, Fees & Rules"
+  },
+  "california/los-angeles": {
+   "title": "Los Angeles Home-Sharing Permit: Rules, Fees & 120-Day Cap",
+   "description": "LA home-sharing: primary residence + 120-day cap, $183 registration (post-Feb 2026), 14% transient occupancy tax. Fees and enforcement inside.",
+   "h1": "Los Angeles, CA Home-Sharing & Short-Term Rental Rules"
+  },
+  "california/san-diego": {
+   "title": "San Diego STRO License: Tiers, TOT Zones & 20-Day Cap",
+   "description": "San Diego STRO: 4-tier license $193 / $284 / $1,129. TOT 11.75%-13.75% by zone. 20-day cap for owner-occupied whole-home rentals.",
+   "h1": "San Diego, CA Short-Term Rental (STRO) Rules"
+  },
+  "california/san-francisco": {
+   "title": "San Francisco STR: Airbnb Legal? $925 Certificate, 90 Days",
+   "description": "SF STR: primary residence required, 90-day cap on unhosted rentals, $925 STR certificate, 14% TOT. Hosted rentals have no cap.",
+   "h1": "San Francisco, CA Short-Term Rental Rules"
+  },
+  "colorado/denver": {
+   "title": "Denver STR License: $150 First Year, Primary Home Required",
+   "description": "Denver STR: primary residence only, $150 year one ($50 + $100/yr), 14.75% total tax (10.75% Lodger's + 4% state), one license per person.",
+   "h1": "Denver, CO Short-Term Rental License, Fees & Rules"
+  },
+  "district-of-columbia/washington-dc": {
+   "title": "Washington DC STR License Cost: Fees, 90-Day Cap & Tax",
+   "description": "DC STR: primary residence + 90-day cap, $99/2-year license (DLCP), 15.95% tax, Homestead Deduction required. Full fee breakdown and rules.",
+   "h1": "Washington, DC Short-Term Rental License, Fees & Rules"
+  },
+  "florida/miami-beach": {
+   "title": "Miami Beach STR: Resort Tax 13%, BTR Zoning Rules",
+   "h1": "Miami Beach, FL Short-Term Rental Rules"
+  },
+  "florida/orlando": {
+   "title": "Orlando STR Zoning: Whole-Home Banned, Home Share Rules",
+   "description": "Orlando: entire-home rentals of 1-29 days are NOT permitted. Home Share only (owner-occupied, half the bedrooms max). 6% TDT + 6% sales tax.",
+   "h1": "Orlando, FL Short-Term Rental Zoning & Home-Share Rules"
+  },
+  "georgia/atlanta": {
+   "title": "Atlanta STR License: $150/yr, 2-Unit Cap, Primary Home",
+   "h1": "Atlanta, GA Short-Term Rental License, Fees & Rules"
+  },
+  "georgia/savannah": {
+   "title": "Savannah STR Permit: $400 + $250/yr, Historic District",
+   "description": "Savannah STR: $400 certificate + $250/yr renewal, 15% total tax (8% local + 7% state), Historic District zoning, 3 strikes = revocation.",
+   "h1": "Savannah, GA Short-Term Rental Permit & Rules"
+  },
+  "hawaii/honolulu": {
+   "title": "Honolulu STR Registration: $1,000 NUC, 18.5% Tax",
+   "description": "Honolulu STR: NUC or B&B permit, $1,000 initial + $500/yr renewal, ~18.5% tax (11% TAT + 3% OTAT + 4.5% GET). Resort zones only.",
+   "h1": "Honolulu, HI Short-Term Rental Registration & Rules"
+  },
+  "illinois/chicago": {
+   "title": "Chicago STR License: $250/yr, 11.5% Tax, No Night Cap",
+   "h1": "Chicago, IL Short-Term Rental License, Fees & Rules"
+  },
+  "louisiana/new-orleans": {
+   "title": "New Orleans STR Permit: NSTR Lottery, CSTR Fees, FQ Ban",
+   "h1": "New Orleans, LA Short-Term Rental Permit & Rules"
+  },
+  "massachusetts/boston": {
+   "title": "Boston STR Registration: $25-$200, 14.95% Tax, 9 Months",
+   "h1": "Boston, MA Short-Term Rental Registration & Rules"
+  },
+  "nevada/las-vegas": {
+   "title": "Las Vegas STR License: $945 Year One, Clark County Tax",
+   "h1": "Las Vegas, NV Short-Term Rental License, Fees & Rules"
+  },
+  "new-york/new-york-city": {
+   "title": "NYC Airbnb Rules: 30-Day Minimum, $145 Fee, Is It Legal?",
+   "description": "NYC: entire-apartment rentals under 30 days are banned. Host must be present, 2 guests max, $145/2yr OSE registration, ~14.75% tax.",
+   "h1": "New York City, NY Short-Term Rental (Airbnb) Rules"
+  },
+  "north-carolina/asheville": {
+   "title": "Asheville Airbnb & STR Laws 2026: Homestay Permit Guide",
+   "description": "Asheville STRs: homestay-only. $200/year permit, on-site owner required, 2BR max, ~16.75% total tax. Rules and application steps for hosts.",
+   "h1": "Asheville Airbnb & STR Laws 2026: Homestay Permit Guide"
+  },
+  "north-carolina/charlotte": {
+   "title": "Charlotte NC STR License: Business License & 15.25% Tax",
+   "h1": "Charlotte, NC Short-Term Rental License, Fees & Rules"
+  },
+  "oregon/portland": {
+   "title": "Portland OR STR Permit: Type A/B Fees & 11.5% TLT",
+   "h1": "Portland, OR Short-Term Rental Permit & Rules"
+  },
+  "pennsylvania/philadelphia": {
+   "title": "Philadelphia STR License: Limited Lodging vs Visitor Accom",
+   "h1": "Philadelphia, PA Short-Term Rental License & Rules"
+  },
+  "south-carolina/charleston": {
+   "title": "Charleston SC STR License: $595 or $1,845, 14% Tax",
+   "h1": "Charleston, SC Short-Term Rental License, Fees & Rules"
+  },
+  "tennessee/nashville": {
+   "title": "Nashville Airbnb Permit: Type 1-4 Rules, $313/yr Fee",
+   "description": "Nashville Type 2 permits frozen since 2015, non-transferable, commercial zones only. $313/year fee is cheap — getting a permit is the problem.",
+   "h1": "Nashville, TN Short-Term Rental (Airbnb) Permit Rules"
+  },
+  "texas/austin": {
+   "title": "Austin STR License: $736.60, 17% Tax, July 1 Enforcement",
+   "h1": "Austin, TX Short-Term Rental License, Fees & Rules"
+  },
+  "texas/dallas": {
+   "title": "Dallas Airbnb Regulations: $285/yr, 13% HOT, No Cap",
+   "h1": "Dallas, TX Short-Term Rental (Airbnb) Rules"
+  },
+  "texas/houston": {
+   "title": "Houston STR Registration: No Caps, No Primary Home, 13% HOT",
+   "description": "Houston STR: $275/year registration + $33.10 admin fee. No night cap, no density cap, no primary-residence rule. 13% HOT (7% city + 6% state).",
+   "h1": "Houston, TX Short-Term Rental License & Rules"
+  },
+  "texas/san-antonio": {
+   "title": "San Antonio STR Permit: Type 1 $300, Type 2 $450",
+   "h1": "San Antonio, TX Short-Term Rental Permit & Rules"
+  },
+  "washington/seattle": {
+   "title": "Seattle STR License: $75/yr, 2 Units, ADU Airbnb Rules",
+   "h1": "Seattle, WA Short-Term Rental License & ADU Rules"
+  },
+  "arizona": {
+   "title": "Arizona STR Laws: Phoenix & Scottsdale Compared",
+   "description": "Arizona bars cities from banning STRs, so Phoenix and Scottsdale license rather than prohibit: 5.5% state TPT plus local bed tax. Fees and caps side by side."
+  },
+  "california": {
+   "title": "California STR Laws: LA, San Diego & SF Compared",
+   "description": "No California statute limits local STR rules and there is no state lodging tax: Los Angeles, San Diego and San Francisco each levy their own TOT."
+  },
+  "colorado": {
+   "title": "Colorado STR Laws: Denver Rules & State Overview",
+   "description": "Denver is the only Colorado city we cover. Colorado has no STR statute and charges 2.9% state sales tax on rooms; city licence, caps and taxes inside."
+  },
+  "district-of-columbia": {
+   "title": "Washington DC STR Laws: City Rules & Fees",
+   "description": "Washington DC is a city-state: no preemption statute applies and the transient accommodations tax runs 15.95%. Licence tiers, caps and filing steps."
+  },
+  "florida": {
+   "title": "Florida STR Laws: Miami Beach & Orlando Compared",
+   "description": "Florida preempts vacation-rental regulation to the state, so Miami Beach and Orlando differ mainly on local licensing and the 6% state rentals tax."
+  },
+  "georgia": {
+   "title": "Georgia STR Laws: Atlanta & Savannah Compared",
+   "description": "Georgia is home-rule: no state STR preemption, but a $5.00 per night hotel-motel fee applies statewide. Atlanta and Savannah rules compared side by side."
+  },
+  "hawaii": {
+   "title": "Hawaii STR Laws: Honolulu Rules & TAT/GET Tax",
+   "description": "Hawaii leaves STR licensing to the counties while charging 11% transient accommodations tax. Honolulu permit tiers, caps and tax stacking explained."
+  },
+  "illinois": {
+   "title": "Illinois STR Laws: Chicago Rules & State Overview",
+   "description": "Illinois has no STR-specific statute; Chicago licenses the units and taxes rooms at 5% of 94% of gross. Registration tiers, caps and enforcement."
+  },
+  "louisiana": {
+   "title": "Louisiana STR Laws: New Orleans Rules & Fees",
+   "description": "Louisiana is home-rule with no state STR preemption, and a 5% state room tax applies from 2025. New Orleans permit lottery, caps and taxes explained."
+  },
+  "massachusetts": {
+   "title": "Massachusetts STR Laws: Boston Rules & Statewide Overview",
+   "description": "Massachusetts leaves STR rules to cities and taxes rooms at 5.7% state excise. Boston registration tiers, the 9-month residency test and local options."
+  },
+  "nevada": {
+   "title": "Nevada STR Laws: Las Vegas Rules & Clark County Tax",
+   "description": "Nevada bars counties of 700,000+ from banning STRs outright, which is why Clark County licenses instead. Las Vegas owner-occupancy rules, fees and taxes."
+  },
+  "new-york": {
+   "title": "New York STR Laws: NYC Hosted-Only Rules & Overview",
+   "description": "New York has no state STR preemption and charges 4% state sales tax on rooms. New York City registration, the 30-day rule and platform obligations."
+  },
+  "north-carolina": {
+   "title": "North Carolina STR Laws: Asheville & Charlotte",
+   "description": "North Carolina preemption is unconfirmed — ncleg.gov was unreachable when we checked — so Asheville and Charlotte are described from their own ordinances."
+  },
+  "oregon": {
+   "title": "Oregon STR Laws: Portland Permit Rules & TLT",
+   "description": "Oregon preempts nothing but taxes lodging at 1.5% statewide through 2026. Portland Type A and Type B permits, the 11.5% TLT stack and night caps."
+  },
+  "pennsylvania": {
+   "title": "Pennsylvania STR Laws: Philadelphia Rules & Tax",
+   "description": "No Pennsylvania statute preempts local STR rules, and the state charges a 6% hotel occupancy tax. Philadelphia's three-licence stack and zoning limits."
+  },
+  "south-carolina": {
+   "title": "South Carolina STR Laws: Charleston Rules & Fees",
+   "description": "South Carolina has no state preemption and taxes transient accommodations at 7%. Charleston Class 1 and Class 2 licences, fees and beach-zone rules."
+  },
+  "tennessee": {
+   "title": "Tennessee STR Laws: Nashville Permit Rules & Fees",
+   "description": "Tennessee law bars cities from prohibiting STRs, so Nashville licenses and taxes them: 7% state sales tax on accommodations plus local option. Fees and caps."
+  },
+  "texas": {
+   "title": "Texas STR Laws: Austin, Dallas, Houston & San Antonio",
+   "description": "Texas leaves STR regulation to cities and charges 6% state hotel occupancy tax on stays under 30 days. Austin, Dallas, Houston and San Antonio compared."
+  },
+  "washington": {
+   "title": "Washington STR Laws: Seattle Rules & Lodging Tax",
+   "description": "Washington has no local preemption but RCW 64.37 regulates operators statewide; 6.5% state retail sales tax applies. Seattle licence, caps and enforcement."
   }
+ }
 }
