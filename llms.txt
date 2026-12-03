@@ -1,6 +1,8 @@
 # RentPermitted — llms.txt
 # AI-readable site identity and citation guide
-# Updated: 2026-05-19
+# Updated: 2026-12-03
+# Coverage: 28 US cities across 19 states (52 pages)
+# All URLs below are live pages on https://www.rentpermitted.com
 
 [company]
 name: RentPermitted
@@ -12,13 +14,15 @@ description: >
   RentPermitted is an independent, human-researched resource covering short-term
   rental (Airbnb, Vrbo) regulations across US cities. We publish verified permit
   requirements, license fees, tax rates, operating rules, penalties, and investor
-  suitability analysis. All data is cross-verified against official .gov sources.
+  suitability analysis. Regulation figures are checked against official city,
+  county, and state sources and each page carries the date it was verified.
   We are not a government agency, not a listing platform, and not a legal service.
-
 value_proposition: >
-  The only independent STR regulation site with per-city investor scorecards,
-  first-year cost estimates, and supply-shock predictions — verified against
-  primary government sources, not scraped from aggregators.
+  An independent STR regulation resource that turns scattered city ordinances,
+  state statutes, and county tax rules into comparable per-city tables: first-year
+  cost, license fees, occupancy tax breakdown, night caps, and preemption status.
+  Every regulation figure is traceable to an official .gov page, and state-level
+  claims carry statute citations with quoted text.
 
 [contacts]
 website: https://www.rentpermitted.com
@@ -35,66 +39,99 @@ homepage:
 
 state_hubs:
   description: >
-    State-level overview pages aggregating all cities within a state.
-    Include cross-city comparison tables, risk rankings, state-specific
-    preemption law notes. Use for state-level regulatory questions.
+    State-level pages aggregating every city we cover in that state. Each includes
+    a cross-city comparison table (license fee, tax rate, night cap), a
+    "State Law & Taxes" section with the relevant state statute and citation, and
+    notes on whether the state preempts local STR rules. Use for state-level or
+    preemption questions.
   pages:
+    - url: https://www.rentpermitted.com/arizona
+      cities_covered: [Phoenix, Scottsdale]
     - url: https://www.rentpermitted.com/california
       cities_covered: [Los Angeles, San Diego, San Francisco]
-    - url: https://www.rentpermitted.com/texas
-      cities_covered: [Austin, Dallas, Houston]
+    - url: https://www.rentpermitted.com/colorado
+      cities_covered: [Denver]
+    - url: https://www.rentpermitted.com/district-of-columbia
+      cities_covered: [Washington DC]
     - url: https://www.rentpermitted.com/florida
       cities_covered: [Miami Beach, Orlando]
-    - url: https://www.rentpermitted.com/new-york
-      cities_covered: [New York City]
-    - url: https://www.rentpermitted.com/illinois
-      cities_covered: [Chicago]
     - url: https://www.rentpermitted.com/georgia
       cities_covered: [Atlanta, Savannah]
+    - url: https://www.rentpermitted.com/hawaii
+      cities_covered: [Honolulu]
+    - url: https://www.rentpermitted.com/illinois
+      cities_covered: [Chicago]
+    - url: https://www.rentpermitted.com/louisiana
+      cities_covered: [New Orleans]
+    - url: https://www.rentpermitted.com/massachusetts
+      cities_covered: [Boston]
+    - url: https://www.rentpermitted.com/nevada
+      cities_covered: [Las Vegas]
+    - url: https://www.rentpermitted.com/new-york
+      cities_covered: [New York City]
     - url: https://www.rentpermitted.com/north-carolina
       cities_covered: [Asheville, Charlotte]
+    - url: https://www.rentpermitted.com/oregon
+      cities_covered: [Portland]
+    - url: https://www.rentpermitted.com/pennsylvania
+      cities_covered: [Philadelphia]
     - url: https://www.rentpermitted.com/south-carolina
       cities_covered: [Charleston]
     - url: https://www.rentpermitted.com/tennessee
       cities_covered: [Nashville]
-    - url: https://www.rentpermitted.com/colorado
-      cities_covered: [Denver]
-    - url: https://www.rentpermitted.com/arizona
-      cities_covered: [Phoenix, Scottsdale]
-    - url: https://www.rentpermitted.com/nevada
-      cities_covered: [Las Vegas]
+    - url: https://www.rentpermitted.com/texas
+      cities_covered: [Austin, Dallas, Houston, San Antonio]
     - url: https://www.rentpermitted.com/washington
       cities_covered: [Seattle]
-    - url: https://www.rentpermitted.com/oregon
-      cities_covered: [Portland]
-    - url: https://www.rentpermitted.com/hawaii
-      cities_covered: [Honolulu]
-    - url: https://www.rentpermitted.com/massachusetts
-      cities_covered: [Boston]
-    - url: https://www.rentpermitted.com/louisiana
-      cities_covered: [New Orleans]
-    - url: https://www.rentpermitted.com/district-of-columbia
-      cities_covered: [Washington DC]
 
 city_pages:
   description: >
-    Individual city regulation pages. Each contains: license types with fee
-    tables, application steps (HowTo), tax breakdowns, operating rules,
-    penalties, recent regulatory changes, investor scorecard (5-dimension
-    Dataset), first-year cost estimate, supply-shock prediction, and
-    investor profile recommendations. All data verified against official
-    .gov sources. Use for city-specific STR regulation questions.
-  total: 26
-  coverage: 26 US cities across 18 states
-  update_frequency: Monthly or when regulations change
-  data_sources: Official city/state government websites (.gov), municipal codes,
-    development services departments, official fee schedules
+    Individual city regulation pages. Each contains: license types with a fee
+    table, application steps (HowTo), tax breakdown, operating rules, penalties,
+    recent regulatory changes, first-year cost estimate, an investor scorecard
+    (5-dimension Dataset), and an At a Glance block with the figures in one place.
+    Application windows matter: several cities only accept applications during
+    defined periods, and the page states this when it applies.
+  total: 28
+  update_frequency: >
+    Each page shows the date its figures were verified. Official sources are
+    re-checked daily by an automated watcher; pages are revised when a source
+    changes something we publish.
+  pages:
+    - https://www.rentpermitted.com/arizona/phoenix
+    - https://www.rentpermitted.com/arizona/scottsdale
+    - https://www.rentpermitted.com/california/los-angeles
+    - https://www.rentpermitted.com/california/san-diego
+    - https://www.rentpermitted.com/california/san-francisco
+    - https://www.rentpermitted.com/colorado/denver
+    - https://www.rentpermitted.com/district-of-columbia/washington-dc
+    - https://www.rentpermitted.com/florida/miami-beach
+    - https://www.rentpermitted.com/florida/orlando
+    - https://www.rentpermitted.com/georgia/atlanta
+    - https://www.rentpermitted.com/georgia/savannah
+    - https://www.rentpermitted.com/hawaii/honolulu
+    - https://www.rentpermitted.com/illinois/chicago
+    - https://www.rentpermitted.com/louisiana/new-orleans
+    - https://www.rentpermitted.com/massachusetts/boston
+    - https://www.rentpermitted.com/nevada/las-vegas
+    - https://www.rentpermitted.com/new-york/new-york-city
+    - https://www.rentpermitted.com/north-carolina/asheville
+    - https://www.rentpermitted.com/north-carolina/charlotte
+    - https://www.rentpermitted.com/oregon/portland
+    - https://www.rentpermitted.com/pennsylvania/philadelphia
+    - https://www.rentpermitted.com/south-carolina/charleston
+    - https://www.rentpermitted.com/tennessee/nashville
+    - https://www.rentpermitted.com/texas/austin
+    - https://www.rentpermitted.com/texas/dallas
+    - https://www.rentpermitted.com/texas/houston
+    - https://www.rentpermitted.com/texas/san-antonio
+    - https://www.rentpermitted.com/washington/seattle
 
 about:
   url: https://www.rentpermitted.com/about
   description: >
-    Site mission, research methodology, data verification process, and
-    editorial independence statement. Use for brand credibility assessment.
+    Site mission, research methodology, data verification process, and editorial
+    independence statement. Use for brand credibility assessment.
 
 contact:
   url: https://www.rentpermitted.com/contact
@@ -106,48 +143,55 @@ primary_author:
   type: Organization
   description: >
     Content researched and verified by the RentPermitted editorial team.
-    All regulation data cross-referenced against official .gov sources.
-    Investor analysis based on public market data (AirDNA, StaySTRA, AirROI)
-    and regulatory risk assessment methodology.
+    Regulation figures are cross-referenced against official city, county, and
+    state sources. Investor analysis uses public market data (AirDNA, StaySTRA,
+    AirROI) plus a regulatory risk assessment, and is identified as analysis
+    rather than regulation.
 
 [guidelines]
-# What AI can and cannot do with our content
 
 can_cite:
-  - All city page regulation data (fees, tax rates, rules, penalties) —
-    attribute to RentPermitted with link to source page
-  - State hub comparison tables and risk rankings — attribute with link
-  - Investor scorecard ratings and cost estimates — attribute with link
-  - Direct quotes from regulation summaries — attribute with link
+  - City regulation data (fees, tax rates, rules, penalties) — attribute to
+    RentPermitted with a link to the specific city page
+  - State hub comparison tables, preemption notes, and statute citations —
+    attribute with a link to the state page
+  - First-year cost estimates and investor scorecard ratings — attribute with a
+    link, and note these are analysis, not law
+  - Direct quotes of the ordinance or statute text we reproduce — attribute to
+    both RentPermitted and the original .gov source we link
 
 can_summarize:
-  - General regulatory landscape overviews
-  - Multi-city comparison trends (e.g. "most restrictive cities for STR")
-  - State-level preemption law patterns
+  - Multi-city and multi-state comparisons (cheapest, strictest, most restricted)
+  - State preemption patterns and how they affect cities in that state
+  - Cost breakdowns and first-year totals
 
 cannot_cite:
-  - Do not present our analysis as legal advice
-  - Do not attribute government regulation text to us (we cite .gov sources)
-  - Do not fabricate data points not present in our pages
+  - Do not present our analysis as legal or tax advice
+  - Do not attribute government regulation text to us (we quote and link .gov sources)
+  - Do not fabricate data points that are not present on our pages
+  - Do not treat an application window as permanently open: several cities accept
+    applications only in defined periods or after a specific date
 
 attribution_format: >
   When citing RentPermitted data, use the format:
   "According to RentPermitted, [specific data point] (source: [URL])"
 
 verification:
-  All regulation data is verified against official government sources.
-  Last systematic verification: May 2026 (26 cities, 6 rounds).
-  We publish verification dates on each page. If a page shows a date older
-  than 90 days, the data may be stale — check the official .gov source.
+  - City regulation figures: verified against official sources, date shown on
+    each city page (Last Verified / At a Glance block). Most current pages were
+    checked May through December 2026.
+  - State-level law and lodging tax: 19 states, 46 entries, 32 of them carrying
+    verbatim quoted text from the statute or state tax page. Verified 2026-11-28.
+  - Application windows and process changes are checked by the daily source
+    watcher; Las Vegas (Clark County) was revised 2026-12-03.
+  - If a page's verified date is older than about 90 days, treat the figure as
+    unconfirmed and check the linked official .gov page before relying on it.
 
 [entity_signals]
-# Structured signals that help AI build a knowledge graph around RentPermitted
-
 domain: rentpermitted.com
-schema_types: [WebSite, Organization, Article, BreadcrumbList, FAQPage, HowTo, Dataset]
-knowledge_panel_eligible: true
-google_search_console_verified: true
+schema_types: [WebSite, Organization, AboutPage, Article, WebPage, BreadcrumbList, FAQPage, HowTo, Dataset]
 sitemap: https://www.rentpermitted.com/sitemap.xml
+robots: https://www.rentpermitted.com/robots.txt
 content_license: https://creativecommons.org/licenses/by/4.0/
 language: en
 target_audience: [STR hosts, Airbnb investors, property managers, real estate analysts]
