@@ -1,11 +1,15 @@
-"""校验 llms.txt 与实际站点一致：每个 URL 必须有对应页面，条数与覆盖数字必须对得上。
+"""校验 llms.txt：格式符合 llms.txt 约定，且与实际站点一致。
 
-会在这些情况下失败（exit 1）：
-  · llms.txt 里出现站点上不存在的 URL
-  · city_pages 的 total 与列出的城市页数、或与磁盘上的城市页数不一致
-  · state_hubs 列出的数量与实际州目录数不一致
-  · coverage 行里的城市/州数字与实际不一致
-  · 出现明显的陈旧标记（如写死 18 states 而实际 19）
+格式要求（来自 llmstxt.org 的约定，也是第三方审计工具在查的）：
+  · Markdown 文本
+  · 至少一个 H1（`# `），且是文件第一行
+  · 正文用 Markdown 链接（`- [标题](url): 说明`），不是裸 URL
+
+一致性要求：
+  · 每个链接都对应站点上真实存在的页面
+  · 城市链接数 = 磁盘上的城市页数；州链接数 = 有城市页的州目录数
+  · `Coverage: N US cities across M states` 与实际一致
+
 用法：python tools/check_llms.py
 """
 from __future__ import annotations
@@ -20,13 +24,11 @@ BASE = "https://www.rentpermitted.com"
 
 
 def disk_pages() -> tuple[set[str], set[str]]:
-    """→ (城市页路径集合, 州目录集合)，路径形如 /texas/austin"""
     cities, states = set(), set()
     for p in ROOT.rglob("index.html"):
-        rel = p.parent.relative_to(ROOT)
-        if p.parent == ROOT or p.parts[-2] == "tools":
+        if p.parent.name in {"templates", "tools"} or p.parent == ROOT:
             continue
-        parts = rel.parts
+        parts = p.parent.relative_to(ROOT).parts
         if len(parts) == 2:
             cities.add(f"/{parts[0]}/{parts[1]}")
         elif len(parts) == 1:
@@ -39,53 +41,58 @@ def main() -> int:
         print("缺 llms.txt")
         return 1
     text = LLMS.read_text(encoding="utf-8")
-    cites, _ = disk_pages()
-    # 州目录 = 有城市页的顶层目录（privacy / affiliate-disclosure 这类单页目录不算）
-    state_dirs = {"/" + c.split("/")[1] for c in cites}
+    problems: list[str] = []
 
-    urls = re.findall(r"https://www\.rentpermitted\.com(/[A-Za-z0-9/_.-]*)", text)
-    urls = [u.rstrip("/") for u in urls if not u.lower().endswith((".xml", ".txt", ".pdf"))]
+    # --- 格式 ---
+    if not text.startswith("# "):
+        problems.append("第一行不是 H1（`# 标题`），llms.txt 约定要求有 H1")
+    if len(re.findall(r"(?m)^# ", text)) != 1:
+        problems.append(f"H1 数量是 {len(re.findall(r'(?m)^# ', text))}，应为 1")
+    links = re.findall(r"\[[^\]]+\]\((https://www\.rentpermitted\.com[^)]*)\)", text)
+    if not links:
+        problems.append("没有任何 Markdown 链接（审计工具会判「文件似乎不包含任何链接」）")
+    bare = re.findall(r"(?m)^\s*-\s+(https://www\.rentpermitted\.com\S+)\s*$", text)
+    if bare:
+        problems.append(f"{len(bare)} 个裸 URL 列表项没写成 Markdown 链接")
+
+    cities, states_disk = disk_pages()
+    state_dirs = {"/" + c.split("/")[1] for c in cities}
+
+    # --- 链接可达 ---
     bad = []
-    for u in sorted(set(urls)):
-        if u in ("", "/"):
+    for u in links:
+        path = u.replace(BASE, "").rstrip("/")
+        if not path:
             continue
-        target = ROOT / u.lstrip("/") / "index.html"
-        if not target.exists():
-            bad.append(u)
-
-    listed_cities = {u for u in urls if u.count("/") == 2}
-    listed_states = {u for u in urls if u.count("/") == 1 and u in state_dirs}
-
-    problems = []
+        if not (ROOT / path.lstrip("/") / "index.html").exists():
+            bad.append(path)
     if bad:
-        problems.append(f"llms.txt 里有 {len(bad)} 个不存在的页面: {bad[:6]}")
-    m = re.search(r"^  total: (\d+)$", text, re.M)
-    if not m:
-        problems.append("没找到 city_pages.total")
-    elif int(m.group(1)) != len(listed_cities):
-        problems.append(f"total={m.group(1)}，但列出了 {len(listed_cities)} 个城市页")
-    if len(listed_cities) != len(cites):
-        problems.append(f"列出 {len(listed_cities)} 个城市页，磁盘上有 {len(cites)} 个")
+        problems.append(f"{len(bad)} 个链接在磁盘上不存在: {bad[:5]}")
+
+    listed_cities = {u.replace(BASE, "").rstrip("/") for u in links} & cities
+    listed_states = {u.replace(BASE, "").rstrip("/") for u in links} & state_dirs
+    if len(listed_cities) != len(cities):
+        problems.append(f"列出 {len(listed_cities)} 个城市页，磁盘上 {len(cities)} 个")
     if len(listed_states) != len(state_dirs):
         missing = sorted(state_dirs - listed_states)
         problems.append(f"列出 {len(listed_states)} 个州 hub，磁盘上 {len(state_dirs)} 个，缺 {missing}")
 
-    cov = re.search(r"# Coverage: (\d+) US cities across (\d+) states", text)
+    cov = re.search(r"Coverage: (\d+) US cities across (\d+) states", text)
     if not cov:
-        problems.append("没找到 Coverage 行")
+        problems.append("没找到 `Coverage: N US cities across M states` 行")
     else:
-        if int(cov.group(1)) != len(cites):
-            problems.append(f"Coverage 写 {cov.group(1)} 城，实际 {len(cites)}")
+        if int(cov.group(1)) != len(cities):
+            problems.append(f"Coverage 写 {cov.group(1)} 城，实际 {len(cities)}")
         if int(cov.group(2)) != len(state_dirs):
             problems.append(f"Coverage 写 {cov.group(2)} 州，实际 {len(state_dirs)}")
 
-    print(f"llms.txt：城市页 {len(listed_cities)}/{len(cites)} · 州 hub {len(listed_states)}/{len(state_dirs)} · "
-          f"URL 总数 {len(set(urls))}")
+    print(f"llms.txt：H1 {len(re.findall(r'(?m)^# ', text))} 个 · Markdown 链接 {len(links)} 个 · "
+          f"城市 {len(listed_cities)}/{len(cities)} · 州 {len(listed_states)}/{len(state_dirs)}")
     if problems:
         for p in problems:
             print("RED  " + p)
         return 1
-    print("GREEN llms.txt 与实际站点一致")
+    print("GREEN llms.txt 格式合规且与实际站点一致")
     return 0
 
 
