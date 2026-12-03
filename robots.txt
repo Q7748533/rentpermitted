@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /affiliate-disclosure/
 Sitemap: https://www.rentpermitted.com/sitemap.xml
-

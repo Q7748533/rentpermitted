@@ -1,0 +1,10 @@
+# Build-only material. This is a static site: nothing here is needed at runtime,
+# so shipping it only exposes source code and internal data at public URLs.
+templates/
+tools/
+scripts/
+data/
+*.py
+
+# The IndexNow key file, llms.txt, robots.txt, sitemap.xml, updates.json and
+# images/ + styles/ must stay deployed.
