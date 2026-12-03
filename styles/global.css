@@ -283,7 +283,7 @@ h3 {
   line-height: 1.6;
 }
 p { margin: 0 0 1rem; }
-a { color: var(--accent); text-decoration: none; font-weight: 500; }
+a { color: var(--green-dark); text-decoration: none; font-weight: 500; }  /* #047857: 5.3:1 on white (WCAG AA); #059669 was 3.6:1 */
 a:hover { text-decoration: underline; }
 
 /* ═══════════════════════════ HERO (Homepage) ═══════════════════════════ */
@@ -473,7 +473,7 @@ footer {
 footer p {
   margin: 0.25rem 0;
   font-size: 0.85rem;
-  color: var(--slate-400);
+  color: var(--slate-500);  /* #64748B: 5.0:1 on white; slate-400 was 2.56:1 */
 }
 footer a {
   color: var(--slate-500);
@@ -908,3 +908,20 @@ input[type="search"]::-webkit-search-results-decoration {
   font-size: 1.08rem;
   color: var(--slate-800);
 }
+/* ═══════════════════════ COMPARISON TABLE (str-rules-by-city) ═══════════════════════ */
+article table th[scope="row"] { white-space: nowrap; }
+article table td.nowrap { white-space: nowrap; }
+article table th[scope="row"] a { display: inline-block; padding: 4px 0; white-space: nowrap; }
+article table .src-count {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+article table .quote-mark { font-weight: 700; margin-left: 4px; }
+/* 6 列数据表在手机上不挤成豆腐块：给最小宽度，让 .table-responsive 横向滚动 */
+.compare-table table { min-width: 900px; }
+.compare-table td, .compare-table th { vertical-align: top; }
+.compare-table th[scope="col"] { font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }

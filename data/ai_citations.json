@@ -1,0 +1,63 @@
+{
+  "_purpose": "记录 rentpermitted.com 有没有被 AI 答案引用。AI Overview 占住首屏后，排名和点击不再是有效指标——唯一能证明内容有用的证据是「这个问题里有没有出现我们」。",
+  "_rules": [
+    "20 个 prompt 固定不变，改了就不能跨周比较（要改就新开一份文件）",
+    "每个 prompt × 每个平台每周查一次，时间固定（建议与 GSC 导出同一天）",
+    "cited 只记三种：true（明确出现我们的域名）/ false（没有）/ partial（出现但只引了页面标题没引数字）",
+    "data_used 记摘要有没有用我们的具体数字（费用、税率、夜上限），这比 cited 更能说明价值",
+    "evidence 必须能回看：截图路径或原文片段，一句「查过了」不算",
+    "同一 (date, prompt, platform) 不允许重复记录；weekly 检查由 tools/ai_citation_ledger.py 做"
+  ],
+  "platforms": ["google_ai_overview", "chatgpt", "perplexity", "gemini", "copilot"],
+  "prompts": [
+    { "id": "p01", "text": "airbnb rules by city", "type": "aggregate" },
+    { "id": "p02", "text": "orlando short term rental laws", "type": "city" },
+    { "id": "p03", "text": "short term rental rules", "type": "head" },
+    { "id": "p04", "text": "chicago short term rental laws", "type": "city" },
+    { "id": "p05", "text": "nashville airbnb permit", "type": "city" },
+    { "id": "p06", "text": "is vrbo allowed in nyc", "type": "platform" },
+    { "id": "p07", "text": "where is the best up-to-date database showing which cities allow or ban short-term rentals", "type": "aggregate" },
+    { "id": "p08", "text": "which u.s. cities have strict str regulations this year", "type": "aggregate" },
+    { "id": "p09", "text": "boston short term rental registration", "type": "city" },
+    { "id": "p10", "text": "austin short term rental license cost", "type": "city" },
+    { "id": "p11", "text": "las vegas short term rental license", "type": "city" },
+    { "id": "p12", "text": "miami beach short term rental rules", "type": "city" },
+    { "id": "p13", "text": "charleston sc short term rental license", "type": "city" },
+    { "id": "p14", "text": "san diego short term rental tax", "type": "city" },
+    { "id": "p15", "text": "new orleans airbnb permit", "type": "city" },
+    { "id": "p16", "text": "seattle short term rental license", "type": "city" },
+    { "id": "p17", "text": "phoenix short term rental laws", "type": "city" },
+    { "id": "p18", "text": "honolulu short term rental permit", "type": "city" },
+    { "id": "p19", "text": "denver short term rental license", "type": "city" },
+    { "id": "p20", "text": "philadelphia short term rental license", "type": "city" }
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "prompt_id": "p01",
+      "platform": "google_ai_overview",
+      "cited": false,
+      "data_used": false,
+      "evidence": "用户截图（sha256 fc4986…）：AI Overview 引用 Airbnb Help Center、Boston.gov、'Short-Term Rental Laws by City (2026) / 20-city comparison table'",
+      "note": "对照表页型被占，我们不在引用列表里"
+    },
+    {
+      "date": "2026-12-03",
+      "prompt_id": "p02",
+      "platform": "google_ai_overview",
+      "cited": false,
+      "data_used": false,
+      "evidence": "用户截图（sha256 726360…）：引用 City of Orlando、Reddit r/orlando",
+      "note": "摘要内容（整房 30 天内禁 / Home Share / 按卧室数）与 Orlando 页判断一致，只是没引用我们"
+    },
+    {
+      "date": "2026-12-03",
+      "prompt_id": "p03",
+      "platform": "google_ai_overview",
+      "cited": false,
+      "data_used": false,
+      "evidence": "用户截图（sha256 dd96b6…）：引用 Boston.gov、Mass.gov、Keycafe",
+      "note": "通用词被本地化成 Boston 规则"
+    }
+  ]
+}
