@@ -56,6 +56,29 @@ def _anchors(html: str) -> list[dict]:
     return out
 
 
+# 裸域名门户首页的处置：换成具体页，或直接丢弃（首页会天天报「变了」，且不含我们的数据）
+# 每条都经过 verify：200（或 403→Wayback）+ 正文 ≥400 字 + 含相关词；找不到具体页的宁可丢弃。
+ROOT_ACTIONS: dict[str, str | None] = {
+    "https://aztaxes.gov/": "https://azdor.gov/business/transaction-privilege-tax",
+    "https://www.miamidade.gov/": "https://wwwx.miamidade.gov/Apps/RER/EPSPortal/PlanReview/CUApplications/Menu",
+    "https://www.myfloridalicense.com/": "https://www.myfloridalicense.com/dbpr/hr/vacation-rentals/",
+    "https://www.orangecountyfl.net/": None,
+    "https://tax.mecknc.gov/": None,
+    "https://abc.austintexas.gov/": None,
+}
+
+
+def apply_root_actions(links: list[dict]) -> list[dict]:
+    out, seen = [], set()
+    for s in links:
+        url = ROOT_ACTIONS.get(s["url"], s["url"])
+        if url is None or url in seen:
+            continue
+        seen.add(url)
+        out.append({**s, "url": url})
+    return out
+
+
 def official_links(raw: str) -> tuple[list[dict], str]:
     """返回 (链接列表, 来源说明)。"""
     block = re.search(r'(?s)id="official-resources".*?</ul>', raw)
@@ -64,8 +87,8 @@ def official_links(raw: str) -> tuple[list[dict], str]:
         for m in re.finditer(r'<a href="(https?://[^"]+)"[^>]*>(.*?)</a>', block.group(0), re.S):
             url, title = m.group(1), re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(2))).strip()
             links.append({"url": url, "title": title})
-        return links, how
-    return _anchors(raw), "body-anchors(缺 official-resources 区块)"
+        return apply_root_actions(links), how
+    return apply_root_actions(_anchors(raw)), "body-anchors(缺 official-resources 区块)"
 
 
 def state_sources() -> list[dict]:

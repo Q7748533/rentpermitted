@@ -28,7 +28,7 @@
      "title": "City of Scottsdale — STR Licensing"
     },
     {
-     "url": "https://aztaxes.gov/",
+     "url": "https://azdor.gov/business/transaction-privilege-tax",
      "title": "Arizona Department of Revenue — TPT"
     },
     {
@@ -100,10 +100,6 @@
      "title": "Denver Excise &amp; Licenses — STR"
     },
     {
-     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals",
-     "title": "Denver STR License Application"
-    },
-    {
      "url": "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic97_ShortTermRentals.pdf",
      "title": "Denver Lodger&#x27;s Tax Information"
     },
@@ -140,7 +136,7 @@
      "title": "Miami Beach — STR Information"
     },
     {
-     "url": "https://www.miamidade.gov/",
+     "url": "https://wwwx.miamidade.gov/Apps/RER/EPSPortal/PlanReview/CUApplications/Menu",
      "title": "Miami-Dade County — Certificate of Use"
     }
    ],
@@ -156,11 +152,7 @@
      "title": "City of Orlando — Short-Term Rentals"
     },
     {
-     "url": "https://www.orangecountyfl.net/",
-     "title": "Orange County STR Information"
-    },
-    {
-     "url": "https://www.myfloridalicense.com/",
+     "url": "https://www.myfloridalicense.com/dbpr/hr/vacation-rentals/",
      "title": "Florida DBPR — Vacation Rentals"
     }
    ],
@@ -326,10 +318,6 @@
     {
      "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/rentals-accommodations",
      "title": "NC Department of Revenue — Rentals &amp; Accommodations"
-    },
-    {
-     "url": "https://tax.mecknc.gov/",
-     "title": "Mecklenburg County Tax Office"
     }
    ],
    "how": "official-resources"
@@ -418,10 +406,6 @@
     {
      "url": "https://www.austintexas.gov/department/short-term-rentals",
      "title": "Austin Development Services — STR Licensing"
-    },
-    {
-     "url": "https://abc.austintexas.gov/",
-     "title": "Austin Build + Connect Portal"
     },
     {
      "url": "https://library.municode.com/tx/austin/codes/code_of_ordinances",
