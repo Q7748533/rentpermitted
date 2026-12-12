@@ -42,7 +42,7 @@ def main() -> int:
         if not table:
             continue
         for row in re.findall(r"<tr>(.*?)</tr>", table.group(1), re.S):
-            city_link = re.search(r'href="/[a-z-]+/([a-z-]+)/"', row)
+            city_link = re.search(r'href="/[a-z-]+/([a-z-]+)/?"', row)
             fee_cell = re.search(r'<td class="fee-cell">(.*?)</td>', row, re.S)
             if not (city_link and fee_cell):
                 continue

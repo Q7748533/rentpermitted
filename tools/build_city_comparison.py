@@ -150,6 +150,7 @@ def build(rs: list[dict], ledger: dict[str, list[dict]]) -> str:
             {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "RentPermitted",
              "url": f"{SITE}/"},
             {"@type": "Article", "@id": f"{URL}#article", "url": URL,
+             "image": f"{SITE}/images/og-default.png",
              "headline": "Short-Term Rental Rules by City: 28 US Cities Compared",
              "description": DESC, "datePublished": "2026-12-03", "dateModified": lastmod,
              "inLanguage": "en",
